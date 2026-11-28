@@ -2252,5 +2252,65 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1901637/000092708926000198/ex_1051057.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1901637/000092708926000198/0000927089-26-000198-index.htm",
     "saved_at": "2026-11-27T06:08:15+08:00"
+  },
+  {
+    "cik": "1333822",
+    "company": "SemiLEDs Corp",
+    "accession": "0001193125-26-479475",
+    "release_date": "2026-11-27",
+    "period_end": "2026-08-31",
+    "period_label": "quarter ended 31 August 2026",
+    "figures": {
+      "revenue": {
+        "value": 6.416,
+        "unit": "USD millions",
+        "quote": "Revenues, net | $ | 6,416"
+      },
+      "operating_income": {
+        "value": 0.454,
+        "unit": "USD millions",
+        "quote": "Income (loss) from operations | 454"
+      },
+      "net_income": {
+        "value": 0.64,
+        "unit": "USD millions",
+        "quote": "Net income (loss) | 640"
+      },
+      "diluted_eps": {
+        "value": 0.08,
+        "unit": "USD per share",
+        "quote": "Basic and diluted | $ | 0.08"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Fourth-quarter revenue was lower than in the third quarter.",
+        "quote": "Revenue for the fourth quarter of fiscal 2026 was $6.4 million, compared to $9.1 million in the third quarter of fiscal 2026."
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "Gross margin and operating margin both fell from the third quarter.",
+        "quote": "Operating margin for the fourth quarter of fiscal 2026 decreased to 7%, compared to 16% for the third quarter of fiscal 2026."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The company expects more buy-sell orders in fiscal 2027 and says revenue may vary a lot.",
+        "quote": "the Company anticipates continuing to receive buy-sell purchase orders in fiscal year 2027."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The release reports profit but lower revenue and margins, and warns of uncertainty and wide swings in future quarters."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1333822-0001193125-26-479475.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1333822/000119312526479475/leds-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1333822/000119312526479475/0001193125-26-479475-index.htm",
+    "saved_at": "2026-11-29T06:08:08+08:00"
   }
 ]
