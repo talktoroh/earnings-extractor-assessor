@@ -2312,5 +2312,81 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1333822/000119312526479475/leds-ex99_1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1333822/000119312526479475/0001193125-26-479475-index.htm",
     "saved_at": "2026-11-29T06:08:08+08:00"
+  },
+  {
+    "cik": "789933",
+    "company": "NACCO INDUSTRIES INC",
+    "accession": "0000789933-26-000191",
+    "release_date": "2026-11-30",
+    "period_end": "2026-09-30",
+    "period_label": "investor presentation, data as of 30 September 2026",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "Management expects the Environmental Solutions business to become profitable in the fourth quarter of 2026 and in 2027.",
+        "quote": "Environmental Solutions Expected to Achieve Profitability in Q4 2026 and in 2027"
+      },
+      {
+        "id": "M2",
+        "topic": "other",
+        "claim": "Management says near-term earnings from Minerals and Royalties are expected to moderate.",
+        "quote": "Minerals & Royalties: Near-term earnings expected to moderate"
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The presentation stresses long-term growth but says some earnings will moderate and some projects are delayed."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/789933-0000789933-26-000191.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/789933/000078993326000191/nacconovember2026investo.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/789933/000078993326000191/0000789933-26-000191-index.htm",
+    "saved_at": "2026-12-02T06:08:29+08:00"
+  },
+  {
+    "cik": "1787297",
+    "company": "Remix Therapeutics, Inc.",
+    "accession": "0001193125-26-482130",
+    "release_date": "2026-11-30",
+    "period_end": "2026-11-24",
+    "period_label": "merger completion release dated 24 November 2026",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "outlook",
+        "claim": "The CEO says the merger and financing fully fund the company through the key data readouts for REM-422.",
+        "quote": "we are fully funded through the key data readouts for REM-422"
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "The company expects its funding to support operations into 2028.",
+        "quote": "Strong financial foundation expected to fund operations into 2028"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls 2027 a pivotal year and says the data further strengthen conviction in REM-422."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1787297-0001193125-26-482130.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526482130/d191677dex991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526482130/0001193125-26-482130-index.htm",
+    "saved_at": "2026-12-02T06:08:29+08:00"
   }
 ]
