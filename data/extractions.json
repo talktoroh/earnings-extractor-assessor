@@ -2388,5 +2388,112 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526482130/d191677dex991.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526482130/0001193125-26-482130-index.htm",
     "saved_at": "2026-12-02T06:08:29+08:00"
+  },
+  {
+    "cik": "1660134",
+    "company": "Okta, Inc.",
+    "accession": "0001660134-26-000086",
+    "release_date": "2026-12-01",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 834,
+        "unit": "USD millions",
+        "quote": "Total revenue | 834 | 742"
+      },
+      "operating_income": {
+        "value": 103,
+        "unit": "USD millions",
+        "quote": "Operating income | 103 | 23"
+      },
+      "net_income": {
+        "value": 121,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 121 | $ | 43"
+      },
+      "diluted_eps": {
+        "value": 0.67,
+        "unit": "USD per share",
+        "quote": "Net income per share, diluted | $ | 0.67 | $ | 0.24"
+      }
+    },
+    "guidance": {
+      "text": "For the fourth quarter of fiscal 2027, Okta expects total revenue of $837 million to $841 million, growth of 10% to 11% year-over-year.",
+      "quote": "Total revenue of $837 million to $841 million, representing a growth rate of 10% to 11% year-over-year;"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Total revenue rose 12% year-over-year, and subscription revenue rose 13%.",
+        "quote": "Total revenue was $834 million, an increase of 12% year-over-year. Subscription revenue was $819 million, an increase of 13% year-over-year."
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CFO says the quarter was marked by accelerating cRPO growth and strong profitability and cash flow.",
+        "quote": "Okta's third quarter results were once again highlighted by accelerating cRPO growth and strong profitability and cash flow"
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "Okta says it takes a prudent approach to forward guidance for Q4 and the full year.",
+        "quote": "For Q4 and FY27 we continue to take a prudent approach to forward guidance."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CFO cites accelerating cRPO growth, strong profitability and cash flow, and total RPO above $5 billion."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1660134-0001660134-26-000086.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000086/okta-10312026_ex991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000086/0001660134-26-000086-index.htm",
+    "saved_at": "2026-12-03T06:08:34+08:00"
+  },
+  {
+    "cik": "8504",
+    "company": "AgEagle Aerial Systems Inc.",
+    "accession": "0001493152-26-054770",
+    "release_date": "2026-12-01",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Third quarter drone revenue rose 22% from the prior-year period.",
+        "quote": "Third quarter drone revenue increased 22% from the prior-year period"
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "The company intends to cut recurring operating expenses by consolidating facilities and reducing outside consulting.",
+        "quote": "These actions are expected to lower the Company’s recurring operating expenses as EagleNXT enters the new year."
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "The CEO says orders are coming in and the focus is on converting the pipeline and aligning costs with revenue.",
+        "quote": "Demand is showing up in our order book."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO says the portfolio is in place, customers are placing orders and the company is well positioned to scale."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/8504-0001493152-26-054770.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/8504/000149315226054770/ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/8504/000149315226054770/0001493152-26-054770-index.htm",
+    "saved_at": "2026-12-03T06:08:34+08:00"
   }
 ]
