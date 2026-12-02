@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T00:46:38+08:00",
+  "fetched_at": "2026-12-03T00:59:58+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,91 +16,91 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-01&enddt=2026-12-02",
       "ok": true,
-      "detail": "HTTP 200, 18 KB in 782 ms"
+      "detail": "HTTP 200, 18 KB in 268 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 86 ms"
+      "detail": "HTTP 200, 148 KB in 42 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 82 ms"
+      "detail": "HTTP 200, 156 KB in 28 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 130 ms"
+      "detail": "HTTP 200, 153 KB in 20 ms"
     },
     {
       "name": "Okta, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000086/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 47 ms"
+      "detail": "HTTP 200, 1 KB in 124 ms"
     },
     {
       "name": "Okta, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000086/okta-10312026_ex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 302 KB in 47 ms"
+      "detail": "HTTP 200, 302 KB in 226 ms"
     },
     {
       "name": "AgEagle Aerial Systems Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/8504/000149315226054770/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 47 ms"
+      "detail": "HTTP 200, 1 KB in 754 ms"
     },
     {
       "name": "AgEagle Aerial Systems Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/8504/000149315226054770/ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 34 KB in 77 ms"
+      "detail": "HTTP 200, 34 KB in 161 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 89 ms"
+      "detail": "HTTP 200, 3,175 KB in 37 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 182 ms"
+      "detail": "HTTP 200, 4,447 KB in 48 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 114 ms"
+      "detail": "HTTP 200, 2,745 KB in 35 ms"
     },
     {
       "name": "Okta, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001660134.json",
       "ok": true,
-      "detail": "HTTP 200, 2,003 KB in 166 ms"
+      "detail": "HTTP 200, 2,003 KB in 24 ms"
     },
     {
       "name": "AgEagle Aerial Systems Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000008504.json",
       "ok": true,
-      "detail": "HTTP 200, 2,727 KB in 408 ms"
+      "detail": "HTTP 200, 2,727 KB in 234 ms"
     },
     {
       "name": "DEERE & CO company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json",
       "ok": true,
-      "detail": "HTTP 200, 5,121 KB in 190 ms"
+      "detail": "HTTP 200, 5,121 KB in 38 ms"
     },
     {
       "name": "Remix Therapeutics, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001787297.json",
       "ok": true,
-      "detail": "HTTP 200, 920 KB in 170 ms"
+      "detail": "HTTP 200, 920 KB in 157 ms"
     }
   ],
   "files": [
