@@ -7173,5 +7173,103 @@
       }
     ],
     "offline": false
+  },
+  {
+    "run_at": "2026-12-04T06:37:46+08:00",
+    "agent": "assessor",
+    "brief": "briefs/2026-12-04-assess.md",
+    "brief_checked": true,
+    "sources": {
+      "ok": 4,
+      "total": 4,
+      "failures": []
+    },
+    "counts": {
+      "to_assess": 4,
+      "checked": 4,
+      "rechecks": 2,
+      "confirmed": 4,
+      "mismatch": 2,
+      "cannot_check": 10
+    },
+    "companies": [
+      {
+        "cik": "315189",
+        "company": "DEERE & CO",
+        "accession": "0001104659-26-131741",
+        "period_label": "quarter ended 1 November 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 0,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "1787297",
+        "company": "Remix Therapeutics, Inc.",
+        "accession": "0001193125-26-482130",
+        "period_label": "merger completion release dated 24 November 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 0,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "1856437",
+        "company": "Victoria's Secret & Co.",
+        "accession": "0001856437-26-000029",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": false,
+        "confirmed": 2,
+        "mismatch": 2,
+        "cannot_check": 0,
+        "claims_match": 3,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 3,
+          "S2": 5,
+          "S3": 3
+        }
+      },
+      {
+        "cik": "48465",
+        "company": "HORMEL FOODS CORP /DE/",
+        "accession": "0000048465-26-000069",
+        "period_label": "quarter ended 25 October 2026",
+        "recheck": false,
+        "confirmed": 2,
+        "mismatch": 0,
+        "cannot_check": 2,
+        "claims_match": 2,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      }
+    ],
+    "headline": "Checked 4 extractions: 4 figures confirmed, 2 mismatches, 10 cannot check.",
+    "radar_check": {
+      "watch_run_at": "2026-12-04T06:08:26+08:00",
+      "watch_brief": "briefs/2026-12-04-watch.md",
+      "brief_says": 37,
+      "saved_for_run": 37,
+      "match": true
+    },
+    "offline": false
   }
 ]
