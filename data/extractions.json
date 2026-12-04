@@ -2627,5 +2627,131 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000069/hrlearningsrelease2026q4.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000069/0000048465-26-000069-index.htm",
     "saved_at": "2026-12-04T06:08:26+08:00"
+  },
+  {
+    "cik": "1005731",
+    "company": "IDT CORP",
+    "accession": "0001437749-26-038838",
+    "release_date": "2026-12-03",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 347.639,
+        "unit": "USD millions",
+        "quote": "Revenue | $ | 347,639"
+      },
+      "operating_income": {
+        "value": 37.192,
+        "unit": "USD millions",
+        "quote": "Income from operations | 37,192"
+      },
+      "net_income": {
+        "value": 30.202,
+        "unit": "USD millions",
+        "quote": "Net income | 30,202"
+      },
+      "diluted_eps": {
+        "value": 1.11,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 1.11"
+      }
+    },
+    "guidance": {
+      "text": "IDT reaffirms its fiscal 2027 outlook of gross profit of $545 to $555 million and Adjusted EBITDA of $176 to $180 million.",
+      "quote": "IDT reaffirms its previously provided growth outlook for FY 2027: consolidated gross profit of $545 to $555 million and Adjusted EBITDA of $176 to $180 million"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Management says revenue and growth were the highest since fiscal 2022, with record gross profit.",
+        "quote": "IDT delivered its highest quarterly revenue – and fastest revenue growth – since fiscal 2022, alongside record gross profit, Adjusted EBITDA and Non-GAAP EPS."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "Management says money transfer digital transactions and revenue each grew 20%.",
+        "quote": "again grew strongly with 20% increases in digital channel transactions and revenue"
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "Management expects results to trend toward the top of the fiscal 2027 ranges.",
+        "quote": "expects results to trend toward the top of their respective ranges"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO cites record gross profit and the fastest revenue growth since fiscal 2022, and expects the top of the outlook ranges."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1005731-0001437749-26-038838.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926038838/ex_998326.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926038838/0001437749-26-038838-index.htm",
+    "saved_at": "2026-12-05T06:11:23+08:00"
+  },
+  {
+    "cik": "1328792",
+    "company": "TECHPRECISION CORP",
+    "accession": "0001104659-26-134332",
+    "release_date": "2026-12-03",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 8.029,
+        "unit": "USD millions",
+        "quote": "Revenue | $ | 8,029"
+      },
+      "operating_income": {
+        "value": -0.855,
+        "unit": "USD millions",
+        "quote": "(Loss) income from operations | (855"
+      },
+      "net_income": {
+        "value": -0.959,
+        "unit": "USD millions",
+        "quote": "Net (loss) income | $ | (959"
+      },
+      "diluted_eps": {
+        "value": -0.09,
+        "unit": "USD per share",
+        "quote": "Net (loss) income per share – diluted | $ | (0.09"
+      }
+    },
+    "guidance": {
+      "text": "The company revised its fiscal 2027 guidance to revenue of $34.0M to $35.0M and EBITDA of $1.8M to $2.2M.",
+      "quote": "we are revising our full year fiscal 2027 guidance to revenue of $34.0M to $35.0M and EBITDA of $1.8M to $2.2M"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says the quarter fell short of expectations, with revenue 12% lower.",
+        "quote": "The second quarter of fiscal year 2027 results fell short of expectations as consolidated revenue was $8.0 million or 12% lower than the same period a year ago."
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "The CEO says Stadco throughput lagged for several named reasons.",
+        "quote": "manufacturing throughput at our Stadco segment was lagging"
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "Management targets double-digit growth in revenue and EBITDA in the second half.",
+        "quote": "In the second half of the year, we are targeting double-digit growth in revenue and EBITDA"
+      }
+    ],
+    "tone": {
+      "label": "cautious",
+      "reason": "The CEO says results fell short of expectations and guidance was revised, while citing a strong backlog."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1328792-0001104659-26-134332.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1328792/000110465926134332/tm2631204d1_ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1328792/000110465926134332/0001104659-26-134332-index.htm",
+    "saved_at": "2026-12-05T06:11:23+08:00"
   }
 ]

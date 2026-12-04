@@ -1,0 +1,203 @@
+Company: TECHPRECISION CORP (CIK 1328792)
+Accession: 0001104659-26-134332
+Results released: 2026-12-03
+Press release: https://www.sec.gov/Archives/edgar/data/1328792/000110465926134332/tm2631204d1_ex99-1.htm
+Filing: https://www.sec.gov/Archives/edgar/data/1328792/000110465926134332/0001104659-26-134332-index.htm
+Saved: 2026-12-05T06:11:23+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 tm2631204d1_ex99-1.htm EXHIBIT 99.1
+Exhibit 99.1
+Company Contact: | Investor Relations Contact:
+Phillip Podgorski | Hayden IR
+Chief Financial Officer | Brett Maas
+TechPrecision Corporation | Phone: 646-536-7331
+Phone: 978-874-0591 | Email: brett@haydenir.com
+Email: podgorskip@Ranor.com | Website: www.haydenir.com
+Website: www.TechPrecision.com
+FOR IMMEDIATE RELEASE
+TechPrecision Corporation Reports Fiscal Year 2027 Second Quarter Financial Results
+· New Credit Agreement signed and secured
+· Strong cash collections, paid down revolver loan by $2.7 million
+Westminster, MA –December 3, 2026 – TechPrecision Corporation (NASDAQ: TPCS) (“TechPrecision” or “the Company”), a custom manufacturer of precision, large-scale fabrication components and precision, large-scale machined metal structural components, today reported financial results for the second quarter of fiscal year 2027. The components that we manufacture are customer designed and sold to customers in the defense and precision industrial markets. We have two wholly owned subsidiaries that are each reportable segment, Ranor and Stadco.
+Management will host a conference call on Thursday, December 3, 2026, at 4.30 p.m. ET, to discuss our financial results for the second quarter of fiscal year 2027.
+“The second quarter of fiscal year 2027 results fell short of expectations as consolidated revenue was $8.0 million or 12% lower than the same period a year ago. Consolidated gross profit was $0.9 million or 62% lower than the same period a year ago. Our Ranor segment continues to execute on strong demand for submarine components as revenue increased by 23%,” stated Alexander Shen, TechPrecision’s Chief Executive Officer. “However, manufacturing throughput at our Stadco segment was lagging; main causes are with one specific customer issuing a stop work on a classified project, certain first article projects, and revenue delay caused by late customer furnished materials, which negatively impacted revenue and gross profit when compared with the same period a year ago.”
+“Revenue for the first half of the fiscal 2027 increased by 4% to $17.1 million, but the Stadco second quarter performance dampened revenue growth, gross profit and EBITDA,” stated Alexander Shen, TechPrecision’s Chief Executive Officer. “Stadco’s operating performance notwithstanding, our financial position has improved with the support of strong operating cashflows and our new Credit Agreement signed on November 3, 2026.”
+“Customer confidence remains high with our funded backlog continuing at a strong $52.0 million as of September 30, 2026, which does not include approximately $23.6 million of additional unfunded purchase orders,” Mr. Shen continued. “We expect to deliver this backlog over the next one to three fiscal years with expectations for gross margin improvement throughout the period.”
+“Given the challenges in the second quarter, we are revising our full year fiscal 2027 guidance to revenue of $34.0M to $35.0M and EBITDA of $1.8M to $2.2M. In the second half of the year, we are targeting double-digit growth in revenue and EBITDA as we continue to execute on the strategic customer and project mix plan as well as new opportunities to help offset weaker first-half performance and bring our full-year results in line with the revised guidance,” stated Alexander Shen, TechPrecision’s Chief Executive Officer.
+The following summary compares the three and six months ended September 30, 2026 to the same prior year period:
+Consolidated Financial Results - Three Months Ended September 30, 2026
+· | Revenue was $8.0 million, a 12% decrease on lower revenue at our Stadco segment.
+· | Cost of revenue was $7.1 million, or a 7% increase on higher material costs at Ranor.
+· | Gross profit was $0.9 million, a decrease of $1.5 million on lower revenue at Stadco and higher costs at Ranor.
+· | SG&A increased by $0.3 million, primarily on an increase in credit losses and outside advisory costs at Stadco.
+· | Operating loss was $0.9 million, on lower revenue and lower margin drop-through at Stadco.
+· | Interest expense decreased 12%, primarily due to lower interest costs incurred on loans.
+· | Net loss was $1.0 million, compared with net income of $0.8 million in the same period a year ago.
+Consolidated Financial Results - Six Months Ended September 30, 2026
+· | Revenue was $17.1 million, a 4% increase on higher revenue at our Ranor segment.
+· | Cost of revenue was $14.8 million, or a 14% increase primarily on higher material costs at Ranor.
+· | Gross profit was $2.3 million, a decrease of $1.1 million on lower revenue at Stadco and higher costs at Ranor.
+· | SG&A increased by $0.2 million, primarily on an increase in bad debt expense and outside advisory costs at Stadco.
+· | Operating loss was $0.9 million, on lower revenue and lower margin drop-through at Stadco.
+· | Interest expense decreased 17%, primarily due to lower interest costs incurred on loans.
+· | Net loss was $1.1 million, compared with net income of $0.2 million in the same period a year ago.
+Financial Position
+On September 30, 2026, and March 31, 2026, the Company had approximately $0.3 million and $0.4 million in cash, respectively. Working capital was negative $0.9 million and total debt was $4.1 million on September 30, 2026. Working capital was negative $0.4 million on March 31, 2026, and debt totaled $7.0 million. Negative working capital reflects required classification of all Bank Loan Agreement obligations as current due to certain debt covenant violations at September 30, 2026.
+Conference Call
+The Company will hold a conference call at 4:30 p.m. Eastern (U.S.) time on Thursday, December 3, 2026. To participate in the live conference call, please dial 1-888-506-0062 five to 10 minutes prior to the scheduled conference call time. International callers should dial 1-973-528-0011. When prompted, reference TechPrecision and enter code 987990.
+A replay will be available until December 17, 2026. To access the replay, dial 1-877-481-4010 or 1-919-882-2331. When prompted, enter Conference Passcode 54894.
+The call will also be available over the Internet and accessible at: https://www.webcaster5.com/Webcast/Page/2198/54894.
+About TechPrecision Corporation
+TechPrecision Corporation, through its wholly owned subsidiaries, Ranor, Inc. and Stadco, is a custom manufacturer of precision, large-scale fabrication components and precision, large-scale machined metal structural components. The manufacturing operations of our Ranor subsidiary are situated on approximately 65 acres in North Central Massachusetts. Leveraging our 145,000 square foot facilities, Ranor provides a full range of custom solutions to transform material into precision finished welded components and precision finished machined components up to 100 tons: manufacturing engineering, materials management and traceability, high-precision heavy fabrication (in-house fabrication operations include cutting, press and roll forming, welding, heat treating, assembly, blasting and painting), heavy high-precision machining (in-house machining operations include CNC programming, finishing, and assembly), QC inspection including portable CMM, NonDestructive Testing, and final packaging.
+All manufacturing at Ranor is performed in accordance with customer requirements. Ranor is an ISO 9001:2015 certificate holder. Ranor is a US defense-centric company with over 95% of its revenue in the defense sector. Ranor is registered and compliant with ITAR.
+The manufacturing operations of our Stadco subsidiary are situated in an industrial self-contained multi-building complex comprised of approximately 183,000 square feet under roof in Los Angeles, California. Stadco manufactures large mission-critical components on several high-profile military aircraft, military helicopter, and military space programs. Stadco has been a critical supplier to a blue-chip customer base that includes some of the largest OEMs and prime contractors in the defense and aerospace industries. Stadco also manufactures tooling, molds, fixtures, jigs and dies used in the production of defense-centric aircraft components.
+Our Stadco subsidiary, similar to Ranor, provides a full range of custom solutions: manufacturing engineering, materials management and traceability, high-precision fabrication (in-house fabrication operations include waterjet cutting, press forming, welding, and assembly) and high-precision machining (in-house machining operations include CNC programming, finishing, and assembly), QC inspection including both fixed and portable CMM NonDestructive Testing, and final packaging. In addition, Stadco features a large electron beam welding cell, and two NonDestructive Testing work cells, a unique mission-critical technology set.
+All manufacturing at Stadco is performed in accordance with customer requirements. Stadco is an AS 9100 D and ISO 9001:2015 certificate holder and a NADCAP NonDestructive Testing certificate holder. Stadco is a US defense-centric company with over 95% of its revenue in the defense sector. Stadco is registered and compliant with ITAR.
+To learn more about the Company, please visit the corporate website at http://www.techprecision.com. Information on the Company's website or any other website does not constitute a part of this press release.
+Safe Harbor Statement
+This release contains certain “forward-looking statements” relating to the business of the Company and its subsidiary companies. All statements other than statements of current or historical fact contained in this press release, including statements that express our intentions, plans, objectives, beliefs, expectations, strategies, predictions or any other statements relating to our future activities or other future events or conditions are forward-looking statements. The words “anticipate,” “believe,” “continue,” “could,” “estimate,” “expect,” “intend,” “may,” “plan,” “predict,” “project,” “prospects,” “will,” “should,” “would” and similar expressions, as they relate to us, are intended to identify forward-looking statements. These statements are based on current expectations, estimates and projections made by management about our business, our industry and other conditions affecting our financial condition, results of operations or business prospects. These statements are not guarantees of future performance and involve risks, uncertainties and assumptions that are difficult to predict. Therefore, actual outcomes and results may differ materially from what is expressed or forecasted in, or implied by, the forward-looking statements due to numerous risks and uncertainties. Factors that could cause such outcomes and results to differ include, but are not limited to, risks and uncertainties arising from: our reliance on individual purchase orders, rather than long-term contracts, to generate revenue; our ability to balance the composition of our revenues and effectively control operating expenses; external factors that may be outside our control, including health emergencies, like epidemics or pandemics, geopolitical conflicts, price inflation, interest rate increases and supply chain disruptions; the availability of appropriate financing facilities impacting our operations, financial condition and/or liquidity; our ability to receive contract awards through competitive bidding processes; our ability to maintain standards to enable us to manufacture products to exacting specifications; our ability to enter new markets for our services; our reliance on a small number of customers for a significant percentage of our business; competitive pressures in the markets we serve; changes in the availability or cost of raw materials and energy for our production facilities; restrictions in our ability to operate our business due to our outstanding indebtedness; government tariffs, regulations and requirements; pricing and business development difficulties; changes in government spending on national defense; our ability to make acquisitions and successfully integrate those acquisitions with our business; our failure to maintain effective internal controls over financial reporting; general industry and market conditions and growth rates; and other risks discussed in the Company’s periodic reports that are filed with the Securities and Exchange Commission and available on its website (www.sec.gov). Any forward-looking statements speak only as of the date on which they are made, and we undertake no obligation to publicly update or revise any forward-looking statements to reflect events or circumstances that may arise after the date of this press release, except as required by applicable law. Investors should evaluate any statements made by us in light of these important factors.
+TECHPRECISION CORPORATION
+CONDENSED CONSOLIDATED BALANCE SHEETS
+(Unaudited) September 30, | March 31,
+(dollars in thousands, except share and per share data) | 2026 | 2026
+ASSETS
+Current assets:
+Cash | $ | 261 | $ | 431
+Accounts receivable, less allowances of $84 and $0 on September 30 and March 31, 2026 | 1,544 | 2,488
+Contract assets | 10,735 | 10,808
+Raw materials | 2,191 | 1,927
+Work-in-process | 830 | 1,027
+Other current assets | 557 | 1,045
+Total current assets | 16,118 | 17,726
+Property, plant and equipment, net | 10,178 | 10,874
+Right of use asset, net | 3,213 | 3,550
+Other noncurrent assets | 246 | 122
+Total assets | $ | 29,755 | $ | 32,272
+LIABILITIES AND STOCKHOLDERS’ EQUITY:
+Current liabilities:
+Accounts payable | $ | 3,720 | $ | 2,415
+Accrued expenses | 4,025 | 3,868
+Income taxes payable | 29 | 31
+Contract liabilities | 3,260 | 2,917
+Customer deposits | 1,252 | 1,252
+Current portion of long-term lease liability | 826 | 800
+Current portion of long-term debt, net | 3,885 | 6,884
+Total current liabilities | 16,997 | 18,167
+Long-term equipment financing | 37 | ---
+Long-term lease liability | 2,488 | 2,864
+Other noncurrent liability | 3,498 | 3,568
+Total liabilities | 23,020 | 24,599
+Stockholders’ Equity:
+Common stock - par value $.0001 per share, 50,000,000 shares authorized: Shares issued and outstanding: September 30, 2026 – 10,210,842 and 10,203,855; March 31, 2026 – 10,078,381 and 10,024,469, respectively. | 1 | 1
+Additional paid in capital | 19,656 | 19,482
+Accumulated deficit | (12,922 | ) | (11,810 | )
+Total stockholders’ equity | 6,735 | 7,673
+Total liabilities and stockholders’ equity | $ | 29,755 | $ | 32,272
+TECHPRECISION CORPORATION
+CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS
+(unaudited)
+Three Months Ended September 30, | Six Months Ended September 30,
+(in thousands, except share and per share data) | 2026 | 2025 | 2026 | 2025
+Revenue | $ | 8,029 | $ | 9,086 | $ | 17,125 | $ | 16,465
+Cost of revenue | 7,088 | 6,628 | 14,784 | 12,977
+Gross profit | 941 | 2,458 | 2,341 | 3,488
+Selling, general and administrative | 1,796 | 1,516 | 3,241 | 3,009
+(Loss) income from operations | (855 | ) | 942 | (900 | ) | 479
+Other income (expense) | --- | 1 | (2 | ) | 2
+Interest expense | (104 | ) | (118 | ) | (210 | ) | (253 | )
+Total other expense | (104 | ) | (117 | ) | (212 | ) | (251 | )
+(Loss) income before income taxes | (959 | ) | 825 | (1,112 | ) | 228
+Income tax expense | --- | --- | --- | ---
+Net (loss) income | $ | (959 | ) | $ | 825 | $ | (1,112 | ) | $ | 228
+Net (loss) income per share - basic | $ | (0.09 | ) | $ | 0.08 | $ | (0.11 | ) | $ | 0.02
+Net (loss) income per share – diluted | $ | (0.09 | ) | $ | 0.08 | $ | (0.11 | ) | $ | 0.02
+Weighted average shares outstanding – basic | 10,148,961 | 9,874,627 | 10,135,193 | 9,816,556
+Weighted average shares outstanding – diluted | 10,148,961 | 10,155,565 | 10,135,193 | 10,029,167
+TECHPRECISION CORPORATION
+REVENUE, COST OF REVENUE, GROSS PROFIT BY SEGMENT
+(Unaudited)
+Three months ended: | September 30, 2026 | September 30, 2025 | Changes
+Percent of | Percent of
+(dollars in thousands) | Amount | Revenue | Amount | Revenue | Amount | Percent
+Revenue
+Ranor | $ | 5,376 | 67 | % | $ | 4,373 | 48 | % | $ | 1,003 | 23 | %
+Stadco | 3,082 | 38 | % | 4,819 | 53 | % | (1,737 | ) | (36 | )%
+Intersegment elimination | (429 | ) | (5 | )% | (106 | ) | (1 | )% | (323 | ) | (305 | )%
+Consolidated Revenue | $ | 8,029 | 100 | % | $ | 9,086 | 100 | % | $ | (1,057 | ) | (12 | )%
+Cost of revenue
+Ranor | $ | 3,745 | 47 | % | $ | 2,271 | 25 | % | $ | 1,474 | 65 | %
+Stadco | 3,734 | 46 | % | 4,463 | 49 | % | (729 | ) | (16 | )%
+Intersegment elimination | (391 | ) | (5 | )% | (106 | ) | (1 | )% | (285 | ) | (269 | )%
+Consolidated Cost of revenue | $ | 7,088 | 88 | % | $ | 6,628 | 73 | % | $ | 460 | 7 | %
+Gross profit1
+Ranor | $ | 2,022 | 25 | % | $ | 2,208 | 24 | % | $ | (186 | ) | (8 | )%
+Stadco | (1,081 | ) | (14 | )% | 250 | 3 | % | (1,331 | ) | (532 | )%
+Consolidated Gross profit | $ | 941 | 12 | % | $ | 2,458 | 27 | % | $ | (1,517 | ) | (62 | )%
+Six months ended: | September 30, 2026 | September 30, 2025 | Changes
+Percent of | Percent of
+(dollars in thousands) | Amount | Revenue | Amount | Revenue | Amount | Percent
+Revenue
+Ranor | $ | 10,837 | 63 | % | $ | 8,670 | 53 | % | $ | 2,167 | 25 | %
+Stadco | 7,146 | 42 | % | 8,151 | 49 | % | (1,005 | ) | (12 | )%
+Intersegment elimination | (858 | ) | (5 | )% | (356 | ) | (2 | )% | (502 | ) | (141 | )%
+Consolidated Revenue | $ | 17,125 | 100 | % | $ | 16,465 | 100 | % | $ | 660 | 4 | %
+Cost of revenue
+Ranor | $ | 8,060 | 47 | % | $ | 5,215 | 32 | % | $ | 2,845 | 55 | %
+Stadco | 7,529 | 44 | % | 8,118 | 49 | % | (589 | ) | (7 | )%
+Intersegment elimination | (805 | ) | (5 | )% | (356 | ) | (2 | )% | (449 | ) | (126 | )%
+Consolidated Cost of revenue | $ | 14,784 | 86 | % | $ | 12,977 | 79 | % | $ | 1,807 | 14 | %
+Gross profit1
+Ranor | $ | 3,582 | 21 | % | $ | 3,701 | 22 | % | $ | (119 | ) | (3 | )%
+Stadco | (1,241 | ) | (7 | )% | (213 | ) | (1 | )% | (1,028 | ) | (482 | )%
+Consolidated Gross profit | $ | 2,341 | 14 | % | $ | 3,488 | 21 | % | $ | (1,147 | ) | (33 | )%
+1Net of intersegment elimination
+TECHPRECISION CORPORATION
+CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS
+(Unaudited)
+Six Months Ended September 30,
+(in thousands) | 2026 | 2025
+CASH FLOWS FROM OPERATING ACTIVITIES:
+Net (loss) income | $ | (1,112 | ) | $ | 228
+Adjustments to reconcile net (loss) income to net cash provided by (used in) operating activities:
+Depreciation and amortization | 1,395 | 1,404
+Amortization of debt issue costs | 33 | 38
+Provision for claims settlement | 109 | ---
+Stock based compensation expense | 174 | 139
+Loss on fixed asset disposals | 2 | ---
+Change in allowance for credit losses | 84 | ---
+Change in contract loss provision | 287 | (136 | )
+Changes in operating assets and liabilities:
+Accounts receivable | 860 | (910 | )
+Contract assets | 73 | (545 | )
+Work-in-process and raw materials | (67 | ) | (840 | )
+Other current assets | 488 | (62 | )
+Accounts payable | 1,305 | 685
+Accrued expenses | (636 | ) | (655 | )
+Contract liabilities | 343 | 402
+Other noncurrent liabilities | (70 | ) | (184 | )
+Net cash provided by (used in) operating activities | 3,268 | (436 | )
+CASH FLOWS FROM INVESTING ACTIVITIES:
+Purchases of property, plant, and equipment | (5,130 | ) | (2,245 | )
+Reimbursements for purchases of property, plant and equipment | 4,814 | 2,907
+Net cash (used in) provided by investing activities | (316 | ) | 662
+CASH FLOWS FROM FINANCING ACTIVITIES:
+Proceeds from equipment financing | 47 | ---
+Debt issue costs | (152 | ) | (30 | )
+Revolver loan borrowings | 16,395 | 8,940
+Revolver loan payments | (19,064 | ) | (8,770 | )
+Payments of principal for leases | (4 | ) | (5 | )
+Repayments of long-term debt | (344 | ) | (336 | )
+Net cash used in financing activities | (3,122 | ) | (201 | )
+Net (decrease) increase in cash | (170 | ) | 25
+Cash at the beginning of period | 431 | 195
+Cash at the end of period | $ | 261 | $ | 220
+EBITDA Non-GAAP Financial Measure
+Three Months ended September 30, | Six Months ended September 30,
+(dollars in thousands) | 2026 | 2025 | Change | 2026 | 2025 | Change
+Net (loss) income | $ | (959 | ) | $ | 825 | $ | (1,784 | ) | $ | (1,112 | ) | $ | 228 | $ | (1,340 | )
+Income tax expense | --- | --- | --- | --- | --- | ---
+Interest expense (1) | 104 | 118 | (14 | ) | 210 | 253 | (43 | )
+Depreciation and amortization | 697 | 703 | (6 | ) | 1,395 | 1,404 | (9 | )
+EBITDA | $ | (158 | ) | $ | 1,646 | $ | (1,804 | ) | $ | 493 | $ | 1,885 | $ | (1,392 | )
+(1) | Includes amortization of debt issue costs
