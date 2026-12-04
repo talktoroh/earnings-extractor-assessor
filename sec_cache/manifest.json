@@ -1,130 +1,123 @@
 {
-  "fetched_at": "2026-12-04T05:09:32+08:00",
+  "fetched_at": "2026-12-04T18:38:35+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-02",
-    "end": "2026-12-03",
+    "start": "2026-12-03",
+    "end": "2026-12-04",
     "first_run": false,
     "note": null
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 16,
-  "answered": 16,
+  "requests": 15,
+  "answered": 15,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-02&enddt=2026-12-03",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-03&enddt=2026-12-04",
       "ok": true,
-      "detail": "HTTP 200, 29 KB in 180 ms"
+      "detail": "HTTP 200, 25 KB in 121 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 126 ms"
+      "detail": "HTTP 200, 148 KB in 130 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 88 ms"
+      "detail": "HTTP 200, 156 KB in 59 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 80 ms"
+      "detail": "HTTP 200, 153 KB in 43 ms"
     },
     {
-      "name": "Victoria's Secret & Co. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000029/index.json",
+      "name": "IDT CORP filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926038838/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 136 ms"
+      "detail": "HTTP 200, 1 KB in 99 ms"
     },
     {
-      "name": "Victoria's Secret & Co. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000029/ex991vsxyq32026earningsrel.htm",
+      "name": "IDT CORP press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926038838/ex_998326.htm",
       "ok": true,
-      "detail": "HTTP 200, 209 KB in 163 ms"
+      "detail": "HTTP 200, 881 KB in 66 ms"
     },
     {
-      "name": "HORMEL FOODS CORP /DE/ filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000069/index.json",
+      "name": "TECHPRECISION CORP filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1328792/000110465926134332/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 65 ms"
+      "detail": "HTTP 200, 1 KB in 22 ms"
     },
     {
-      "name": "HORMEL FOODS CORP /DE/ filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000069/0000048465-26-000069-index.htm",
+      "name": "TECHPRECISION CORP press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1328792/000110465926134332/tm2631204d1_ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 9 KB in 131 ms"
-    },
-    {
-      "name": "HORMEL FOODS CORP /DE/ press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000069/hrlearningsrelease2026q4.htm",
-      "ok": true,
-      "detail": "HTTP 200, 754 KB in 146 ms"
+      "detail": "HTTP 200, 230 KB in 36 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 125 ms"
+      "detail": "HTTP 200, 3,175 KB in 74 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 196 ms"
+      "detail": "HTTP 200, 4,447 KB in 111 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 129 ms"
+      "detail": "HTTP 200, 2,745 KB in 85 ms"
     },
     {
-      "name": "Victoria's Secret & Co. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001856437.json",
+      "name": "IDT CORP company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001005731.json",
       "ok": true,
-      "detail": "HTTP 200, 1,214 KB in 230 ms"
+      "detail": "HTTP 200, 3,290 KB in 129 ms"
     },
     {
-      "name": "HORMEL FOODS CORP /DE/ company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000048465.json",
+      "name": "TECHPRECISION CORP company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001328792.json",
       "ok": true,
-      "detail": "HTTP 200, 3,443 KB in 120 ms"
+      "detail": "HTTP 200, 2,438 KB in 66 ms"
     },
     {
       "name": "DEERE & CO company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json",
       "ok": true,
-      "detail": "HTTP 200, 5,121 KB in 111 ms"
+      "detail": "HTTP 200, 5,121 KB in 105 ms"
     },
     {
       "name": "Remix Therapeutics, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001787297.json",
       "ok": true,
-      "detail": "HTTP 200, 920 KB in 310 ms"
+      "detail": "HTTP 200, 920 KB in 174 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000048465.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000315189.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001005731.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001328792.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001787297.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001856437.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
-    "www.sec.gov_Archives_edgar_data_1856437_000185643726000029_ex991vsxyq32026earningsrel.htm",
-    "www.sec.gov_Archives_edgar_data_1856437_000185643726000029_index.json",
-    "www.sec.gov_Archives_edgar_data_48465_000004846526000069_0000048465-26-000069-index.htm",
-    "www.sec.gov_Archives_edgar_data_48465_000004846526000069_hrlearningsrelease2026q4.htm",
-    "www.sec.gov_Archives_edgar_data_48465_000004846526000069_index.json"
+    "www.sec.gov_Archives_edgar_data_1005731_000143774926038838_ex_998326.htm",
+    "www.sec.gov_Archives_edgar_data_1005731_000143774926038838_index.json",
+    "www.sec.gov_Archives_edgar_data_1328792_000110465926134332_index.json",
+    "www.sec.gov_Archives_edgar_data_1328792_000110465926134332_tm2631204d1_ex99-1.htm"
   ]
 }
