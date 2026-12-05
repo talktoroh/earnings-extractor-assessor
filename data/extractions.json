@@ -2753,5 +2753,43 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1328792/000110465926134332/tm2631204d1_ex99-1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1328792/000110465926134332/0001104659-26-134332-index.htm",
     "saved_at": "2026-12-05T06:11:23+08:00"
+  },
+  {
+    "cik": "710752",
+    "company": "SABINE ROYALTY TRUST",
+    "accession": "0001193125-26-487939",
+    "release_date": "2026-12-04",
+    "period_end": "2026-11-30",
+    "period_label": "monthly distribution for December 2026",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The Trustee says this month's distribution is higher than the previous month's, mainly because of higher gas production and higher prices.",
+        "quote": "This month’s distribution is higher than the previous month’s primarily due to an increase in natural gas production along with higher oil and natural gas pricing, slightly offset by lower oil volumes."
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "The Trustee says about $548,000 of 2026 Ad Valorem taxes were deducted from this month's distribution.",
+        "quote": "Approximately $548,000 for 2026 Ad Valorem taxes were deducted from this month’s distribution as compared to $457,000 this time last year."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The Trustee reports a higher distribution but also notes lower oil volumes and normal tax deductions."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/710752-0001193125-26-487939.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/710752/000119312526487939/sbr-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/710752/000119312526487939/0001193125-26-487939-index.htm",
+    "saved_at": "2026-12-06T06:07:31+08:00"
   }
 ]
