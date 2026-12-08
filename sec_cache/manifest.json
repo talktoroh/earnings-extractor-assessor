@@ -1,76 +1,112 @@
 {
-  "fetched_at": "2026-12-07T10:51:35+08:00",
+  "fetched_at": "2026-12-08T15:05:25+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-05",
-    "end": "2026-12-06",
+    "start": "2026-12-06",
+    "end": "2026-12-08",
     "first_run": false,
     "note": null
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 11,
-  "answered": 10,
+  "requests": 17,
+  "answered": 16,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-05&enddt=2026-12-06",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-06&enddt=2026-12-08",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 187 ms"
+      "detail": "HTTP 200, 4 KB in 177 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 212 ms"
+      "detail": "HTTP 200, 148 KB in 87 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 204 ms"
+      "detail": "HTTP 200, 156 KB in 49 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 166 ms"
+      "detail": "HTTP 200, 153 KB in 51 ms"
+    },
+    {
+      "name": "Oil-Dri Corp of America filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/74046/000162828026077706/index.json",
+      "ok": true,
+      "detail": "HTTP 200, 1 KB in 100 ms"
+    },
+    {
+      "name": "Oil-Dri Corp of America press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/74046/000162828026077706/odcf27q1ex991-earningsrele.htm",
+      "ok": true,
+      "detail": "HTTP 200, 158 KB in 54 ms"
+    },
+    {
+      "name": "VIRCO MFG CORPORATION filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/751365/000162828026077670/index.json",
+      "ok": true,
+      "detail": "HTTP 200, 1 KB in 44 ms"
+    },
+    {
+      "name": "VIRCO MFG CORPORATION press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/751365/000162828026077670/exhibit991q310312026pressr.htm",
+      "ok": true,
+      "detail": "HTTP 200, 118 KB in 52 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 294 ms"
+      "detail": "HTTP 200, 3,175 KB in 184 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 316 ms"
+      "detail": "HTTP 200, 4,447 KB in 117 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 255 ms"
+      "detail": "HTTP 200, 2,745 KB in 150 ms"
+    },
+    {
+      "name": "Oil-Dri Corp of America company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000074046.json",
+      "ok": true,
+      "detail": "HTTP 200, 2,531 KB in 675 ms"
+    },
+    {
+      "name": "VIRCO MFG CORPORATION company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000751365.json",
+      "ok": true,
+      "detail": "HTTP 200, 2,660 KB in 171 ms"
     },
     {
       "name": "DEERE & CO company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json",
       "ok": true,
-      "detail": "HTTP 200, 5,121 KB in 306 ms"
+      "detail": "HTTP 200, 5,121 KB in 180 ms"
     },
     {
       "name": "Remix Therapeutics, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001787297.json",
       "ok": true,
-      "detail": "HTTP 200, 920 KB in 359 ms"
+      "detail": "HTTP 200, 920 KB in 159 ms"
     },
     {
       "name": "IDT CORP company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001005731.json",
       "ok": true,
-      "detail": "HTTP 200, 3,290 KB in 301 ms"
+      "detail": "HTTP 200, 3,290 KB in 183 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -80,7 +116,9 @@
     }
   ],
   "files": [
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000074046.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000315189.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000751365.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001005731.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
@@ -89,6 +127,10 @@
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
-    "efts.sec.gov_search-index_from0.json"
+    "efts.sec.gov_search-index_from0.json",
+    "www.sec.gov_Archives_edgar_data_74046_000162828026077706_index.json",
+    "www.sec.gov_Archives_edgar_data_74046_000162828026077706_odcf27q1ex991-earningsrele.htm",
+    "www.sec.gov_Archives_edgar_data_751365_000162828026077670_exhibit991q310312026pressr.htm",
+    "www.sec.gov_Archives_edgar_data_751365_000162828026077670_index.json"
   ]
 }
