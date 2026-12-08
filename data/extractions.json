@@ -2791,5 +2791,125 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/710752/000119312526487939/sbr-ex99_1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/710752/000119312526487939/0001193125-26-487939-index.htm",
     "saved_at": "2026-12-06T06:07:31+08:00"
+  },
+  {
+    "cik": "74046",
+    "company": "Oil-Dri Corp of America",
+    "accession": "0001628280-26-077706",
+    "release_date": "2026-12-07",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 127.908,
+        "unit": "USD millions",
+        "quote": "Net Sales | $ | 127,908"
+      },
+      "operating_income": {
+        "value": 17.124,
+        "unit": "USD millions",
+        "quote": "Income from Operations | 17,124"
+      },
+      "net_income": {
+        "value": 13.585,
+        "unit": "USD millions",
+        "quote": "Net Income | 13,585"
+      },
+      "diluted_eps": {
+        "value": 0.94,
+        "unit": "USD per share",
+        "quote": "Diluted Common | $ | 0.94"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Management says sales grew, led by cat litter and animal health products.",
+        "quote": "We began fiscal 2027 with solid top-line growth, led by increased sales of cat litter and animal health products."
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "Management says higher freight and packaging costs pressured gross profit and margins.",
+        "quote": "significantly higher freight and packaging costs put substantial pressure on gross profit dollars and margins"
+      },
+      {
+        "id": "M3",
+        "topic": "profit",
+        "claim": "Management says net income fell year on year despite price rises and cost control.",
+        "quote": "Even after executing price increases, operational efficiencies, and disciplined expense management, net income decreased year-over-year."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The CEO cites solid sales growth and a record cash position, but calls the quarter challenging and notes continuing inflation."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/74046-0001628280-26-077706.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/74046/000162828026077706/odcf27q1ex991-earningsrele.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/74046/000162828026077706/0001628280-26-077706-index.htm",
+    "saved_at": "2026-12-09T06:07:45+08:00"
+  },
+  {
+    "cik": "751365",
+    "company": "VIRCO MFG CORPORATION",
+    "accession": "0001628280-26-077670",
+    "release_date": "2026-12-07",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 46.74,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 46,740"
+      },
+      "operating_income": {
+        "value": -4.627,
+        "unit": "USD millions",
+        "quote": "Operating (loss) income | (4,627)"
+      },
+      "net_income": {
+        "value": -3.181,
+        "unit": "USD millions",
+        "quote": "Net (loss) income | $ | (3,181)"
+      },
+      "diluted_eps": {
+        "value": -0.2,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | (0.20)"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The company reports a third-quarter net loss on slightly lower sales.",
+        "quote": "Virco Mfg. Corporation reported a net loss of $3.2 million on third quarter sales of $46.7 million"
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "Management links the lower gross profit to lower revenue and higher input costs.",
+        "quote": "due to a combination of lower revenue and higher input costs for a number of raw materials including steel, plastic resin, and small imported components"
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "Management sees signs that demand is stabilising, though some headwinds remain.",
+        "quote": "Despite signs of demand stabilization, serious headwinds for import-based models seem likely to continue."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "Management reports a loss and a 3% fall in shipments plus backlog, but points to stabilising demand and a strong balance sheet."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/751365-0001628280-26-077670.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/751365/000162828026077670/exhibit991q310312026pressr.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/751365/000162828026077670/0001628280-26-077670-index.htm",
+    "saved_at": "2026-12-09T06:07:45+08:00"
   }
 ]
