@@ -2911,5 +2911,116 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/751365/000162828026077670/exhibit991q310312026pressr.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/751365/000162828026077670/0001628280-26-077670-index.htm",
     "saved_at": "2026-12-09T06:07:45+08:00"
+  },
+  {
+    "cik": "866787",
+    "company": "AUTOZONE INC",
+    "accession": "0001171843-26-007951",
+    "release_date": "2026-12-08",
+    "period_end": "2026-11-21",
+    "period_label": "quarter ended 21 November 2026",
+    "figures": {
+      "revenue": {
+        "value": 4961.535,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 4,961,535 | $ | 4,628,630"
+      },
+      "operating_income": {
+        "value": 899.391,
+        "unit": "USD millions",
+        "quote": "Operating profit (EBIT) | 899,391 | 784,205"
+      },
+      "net_income": {
+        "value": 615.76,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 615,760 | $ | 530,823"
+      },
+      "diluted_eps": {
+        "value": 37.51,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 37.51 | $ | 31.04"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says sales growth was strong in both domestic and international businesses.",
+        "quote": "I want to thank our AutoZoners for another quarter of strong sales growth. Both our Domestic and International businesses performed well and accelerated from last quarter’s run rates"
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "Operating expenses rose as a share of sales because of growth investments.",
+        "quote": "Operating expenses, as a percentage of sales, were 34.6% versus last year at 34.0%. Deleverage was primarily driven by investments to support our growth initiatives."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO describes strong sales growth and good performance in both businesses."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/866787-0001171843-26-007951.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/866787/000117184326007951/exh_991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/866787/000117184326007951/0001171843-26-007951-index.htm",
+    "saved_at": "2026-12-10T06:07:25+08:00"
+  },
+  {
+    "cik": "1817358",
+    "company": "Academy Sports & Outdoors, Inc.",
+    "accession": "0001817358-26-000160",
+    "release_date": "2026-12-08",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 1444.7,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 1,444.7 | $ | 1,383.7 | 4.4%"
+      },
+      "operating_income": {
+        "value": 93.661,
+        "unit": "USD millions",
+        "quote": "Operating income | 93,661 | 6.5 | % | 100,392 | 7.3 | %"
+      },
+      "net_income": {
+        "value": 74.284,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 74,284 | 5.1 | % | $ | 71,562 | 5.2 | %"
+      },
+      "diluted_eps": {
+        "value": 1.18,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 1.18 | $ | 1.05"
+      }
+    },
+    "guidance": {
+      "text": "For fiscal 2026 the company now guides to net sales of $6,330 to $6,390 million.",
+      "quote": "Net sales | $6,230 | $6,355 | $6,330 | $6,390 | $6,053 | 5.1 | %"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says sales grew 4.4% and comparable sales rose 0.5%.",
+        "quote": "We delivered another quarter of solid growth, with sales increasing 4.4%, which translated into a 0.5% positive comp"
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "The CFO says the company faces a value-focused and promotional consumer environment.",
+        "quote": "Our disciplined approach to expense management, inventory management and capital allocation remains a priority as we navigate a value-focused and increasingly promotional consumer environment."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls it solid growth and expresses confidence, while the CFO notes a promotional consumer environment."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1817358-0001817358-26-000160.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1817358/000181735826000160/exhibit991pressreleaseq320.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1817358/000181735826000160/0001817358-26-000160-index.htm",
+    "saved_at": "2026-12-10T06:07:25+08:00"
   }
 ]
