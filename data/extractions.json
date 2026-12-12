@@ -3249,5 +3249,91 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/0000909832-26-000181-index.htm",
     "saved_at": "2026-12-12T06:10:06+08:00"
+  },
+  {
+    "cik": "15847",
+    "company": "BUTLER NATIONAL CORP",
+    "accession": "0000015847-26-000056",
+    "release_date": "2026-12-11",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 34.317,
+        "unit": "USD millions",
+        "quote": "Revenue | $ | 34,317 | $ | 23,251"
+      },
+      "operating_income": {
+        "value": 12.999,
+        "unit": "USD millions",
+        "quote": "Operating Income | $ | 12,999 | $ | 7,077"
+      },
+      "net_income": {
+        "value": 9.357,
+        "unit": "USD millions",
+        "quote": "Net Income | $ | 9,357 | $ | 5,994"
+      },
+      "diluted_eps": {
+        "value": 0.15,
+        "unit": "USD per share",
+        "quote": "Diluted Earnings Per Share | $ | 0.15 | $ | 0.09"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Management says revenue rose 48% and operating income rose 84% in the quarter.",
+        "quote": "Butler National delivered strong second-quarter financial results, with revenue increasing 48% and operating income increasing 84%"
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "Management says the consolidated operating margin was about 38%, against 30% a year earlier.",
+        "quote": "resulting in a consolidated operating margin of approximately 38%, compared to 30% in the prior-year quarter"
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "Management cautions that the timing and size of aircraft modification programmes can make quarterly results vary.",
+        "quote": "the timing, size and scope of individual aircraft modification programs, as well as the mix of products and services delivered, can result in meaningful variability in revenue and operating profitability from quarter to quarter"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "Management calls the results strong, but also notes that results can vary from quarter to quarter."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/15847-0000015847-26-000056.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/15847/000001584726000056/a103126pressrelease-filing.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/15847/000001584726000056/0000015847-26-000056-index.htm",
+    "saved_at": "2026-12-13T06:10:04+08:00"
+  },
+  {
+    "cik": "1297937",
+    "company": "PARKS AMERICA, INC",
+    "accession": "0001493152-26-056399",
+    "release_date": "2026-12-11",
+    "period_end": "2026-09-27",
+    "period_label": "quarter ended 27 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 2.721497,
+        "unit": "USD millions",
+        "quote": "Total revenue | $ | 1,386,334 | $ | 808,495 | $ | 526,668 | $ | 2,721,497"
+      },
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [],
+    "tone": null,
+    "picked_from_radar": true,
+    "source_file": "sources/1297937-0001493152-26-056399.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1297937/000149315226056399/ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1297937/000149315226056399/0001493152-26-056399-index.htm",
+    "saved_at": "2026-12-13T06:10:04+08:00"
   }
 ]
