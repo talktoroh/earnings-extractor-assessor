@@ -1,118 +1,112 @@
 {
-  "fetched_at": "2026-12-11T19:07:18+08:00",
+  "fetched_at": "2026-12-12T19:01:35+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-10",
-    "end": "2026-12-11",
+    "start": "2026-12-11",
+    "end": "2026-12-12",
     "first_run": false,
     "note": null
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 22,
-  "answered": 21,
+  "requests": 23,
+  "answered": 22,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-10&enddt=2026-12-11",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-11&enddt=2026-12-12",
       "ok": true,
-      "detail": "HTTP 200, 14 KB in 58 ms"
+      "detail": "HTTP 200, 6 KB in 365 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 60 ms"
+      "detail": "HTTP 200, 148 KB in 135 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 41 ms"
+      "detail": "HTTP 200, 156 KB in 28 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 37 ms"
+      "detail": "HTTP 200, 153 KB in 21 ms"
     },
     {
-      "name": "HOOKER FURNISHINGS Corp filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1077688/000117184326007985/index.json",
+      "name": "BUTLER NATIONAL CORP filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/15847/000001584726000056/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 67 ms"
+      "detail": "HTTP 200, 1 KB in 146 ms"
     },
     {
-      "name": "HOOKER FURNISHINGS Corp filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/1077688/000117184326007985/0001171843-26-007985-index.htm",
+      "name": "BUTLER NATIONAL CORP filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/15847/000001584726000056/0000015847-26-000056-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 55 ms"
+      "detail": "HTTP 200, 10 KB in 45 ms"
     },
     {
-      "name": "HOOKER FURNISHINGS Corp press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1077688/000117184326007985/exh_991.htm",
+      "name": "BUTLER NATIONAL CORP press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/15847/000001584726000056/a103126pressrelease-filing.htm",
       "ok": true,
-      "detail": "HTTP 200, 298 KB in 80 ms"
+      "detail": "HTTP 200, 51 KB in 36 ms"
     },
     {
-      "name": "COSTCO WHOLESALE CORP /NEW filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/index.json",
+      "name": "PARKS AMERICA, INC filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1297937/000149315226056399/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 47 ms"
+      "detail": "HTTP 200, 1 KB in 32 ms"
     },
     {
-      "name": "COSTCO WHOLESALE CORP /NEW press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm",
+      "name": "PARKS AMERICA, INC press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1297937/000149315226056399/ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 118 KB in 159 ms"
+      "detail": "HTTP 200, 88 KB in 56 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 76 ms"
+      "detail": "HTTP 200, 3,175 KB in 102 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 54 ms"
+      "detail": "HTTP 200, 4,447 KB in 30 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 50 ms"
+      "detail": "HTTP 200, 2,745 KB in 51 ms"
     },
     {
-      "name": "HOOKER FURNISHINGS Corp company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001077688.json",
+      "name": "BUTLER NATIONAL CORP company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000015847.json",
       "ok": true,
-      "detail": "HTTP 200, 3,168 KB in 94 ms"
+      "detail": "HTTP 200, 2,405 KB in 251 ms"
     },
     {
-      "name": "COSTCO WHOLESALE CORP /NEW company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000909832.json",
+      "name": "PARKS AMERICA, INC company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001297937.json",
       "ok": true,
-      "detail": "HTTP 200, 3,613 KB in 116 ms"
+      "detail": "HTTP 200, 1,617 KB in 193 ms"
     },
     {
       "name": "DEERE & CO company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json",
       "ok": true,
-      "detail": "HTTP 200, 5,121 KB in 492 ms"
+      "detail": "HTTP 200, 5,121 KB in 25 ms"
     },
     {
       "name": "Remix Therapeutics, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001787297.json",
       "ok": true,
-      "detail": "HTTP 200, 920 KB in 169 ms"
-    },
-    {
-      "name": "IDT CORP company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001005731.json",
-      "ok": true,
-      "detail": "HTTP 200, 3,334 KB in 292 ms"
+      "detail": "HTTP 200, 920 KB in 242 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -124,37 +118,50 @@
       "name": "Oil-Dri Corp of America company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000074046.json",
       "ok": true,
-      "detail": "HTTP 200, 2,531 KB in 248 ms"
+      "detail": "HTTP 200, 2,531 KB in 284 ms"
     },
     {
       "name": "VIRCO MFG CORPORATION company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000751365.json",
       "ok": true,
-      "detail": "HTTP 200, 2,660 KB in 224 ms"
+      "detail": "HTTP 200, 2,660 KB in 239 ms"
     },
     {
       "name": "AUTOZONE INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000866787.json",
       "ok": true,
-      "detail": "HTTP 200, 3,397 KB in 102 ms"
+      "detail": "HTTP 200, 3,397 KB in 26 ms"
     },
     {
       "name": "ADOBE INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000796343.json",
       "ok": true,
-      "detail": "HTTP 200, 4,233 KB in 93 ms"
+      "detail": "HTTP 200, 4,233 KB in 386 ms"
+    },
+    {
+      "name": "HOOKER FURNISHINGS Corp company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001077688.json",
+      "ok": true,
+      "detail": "HTTP 200, 3,227 KB in 325 ms"
+    },
+    {
+      "name": "COSTCO WHOLESALE CORP /NEW company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000909832.json",
+      "ok": true,
+      "detail": "HTTP 200, 3,613 KB in 463 ms"
     }
   ],
   "files": [
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000015847.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000074046.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000315189.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000751365.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000796343.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000866787.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000909832.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001005731.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001077688.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001297937.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001787297.json",
@@ -162,10 +169,10 @@
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
-    "www.sec.gov_Archives_edgar_data_1077688_000117184326007985_0001171843-26-007985-index.htm",
-    "www.sec.gov_Archives_edgar_data_1077688_000117184326007985_exh_991.htm",
-    "www.sec.gov_Archives_edgar_data_1077688_000117184326007985_index.json",
-    "www.sec.gov_Archives_edgar_data_909832_000090983226000181_costex9918-k121026.htm",
-    "www.sec.gov_Archives_edgar_data_909832_000090983226000181_index.json"
+    "www.sec.gov_Archives_edgar_data_1297937_000149315226056399_ex99-1.htm",
+    "www.sec.gov_Archives_edgar_data_1297937_000149315226056399_index.json",
+    "www.sec.gov_Archives_edgar_data_15847_000001584726000056_0000015847-26-000056-index.htm",
+    "www.sec.gov_Archives_edgar_data_15847_000001584726000056_a103126pressrelease-filing.htm",
+    "www.sec.gov_Archives_edgar_data_15847_000001584726000056_index.json"
   ]
 }
