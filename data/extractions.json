@@ -3335,5 +3335,125 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1297937/000149315226056399/ex99-1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1297937/000149315226056399/0001493152-26-056399-index.htm",
     "saved_at": "2026-12-13T06:10:04+08:00"
+  },
+  {
+    "cik": "771856",
+    "company": "CHAMPIONS ONCOLOGY, INC.",
+    "accession": "0001628280-26-079042",
+    "release_date": "2026-12-15",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 16.171,
+        "unit": "USD millions",
+        "quote": "Oncology revenue | $ | 16,171 | $ | 15,035"
+      },
+      "operating_income": {
+        "value": 0.233,
+        "unit": "USD millions",
+        "quote": "Income (loss) from operations | 233 | 185"
+      },
+      "net_income": {
+        "value": 0.222,
+        "unit": "USD millions",
+        "quote": "Net income (loss) | $ | 222 | $ | 237"
+      },
+      "diluted_eps": {
+        "value": 0.02,
+        "unit": "USD per share",
+        "quote": "and diluted | $ | 0.02 | $ | 0.02"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CFO says second quarter revenue rose 8% year over year to $16.2 million.",
+        "quote": "Second quarter revenue increased 8% year over year to $16.2 million, while oncology services margin improved to 55%."
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "The release says the oncology services margin improved because of Data revenue and lower outsourced laboratory costs.",
+        "quote": "Oncology services margin improved to 55% compared with 52% in the prior-year period, reflecting increased Data revenue and lower outsourced laboratory costs."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CFO says the company is well positioned to sustain its positive trajectory through the rest of the fiscal year.",
+        "quote": "we believe we're well positioned to sustain this positive trajectory through the remainder of the fiscal year."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO and CFO speak of progress, improving margins and profitability, and of sustaining momentum."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/771856-0001628280-26-079042.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/771856/000162828026079042/csbr8-k10312026ex991xq2.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/771856/000162828026079042/0001628280-26-079042-index.htm",
+    "saved_at": "2026-12-16T06:10:07+08:00"
+  },
+  {
+    "cik": "935419",
+    "company": "RCI HOSPITALITY HOLDINGS, INC.",
+    "accession": "0001628280-26-078908",
+    "release_date": "2026-12-14",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 71.409,
+        "unit": "USD millions",
+        "quote": "Total revenues | 71,409 | 100.0 | % | 70,930"
+      },
+      "operating_income": {
+        "value": 4.034,
+        "unit": "USD millions",
+        "quote": "Income (loss) from operations | 4,034 | 5.6 | % | (523)"
+      },
+      "net_income": {
+        "value": 0.924,
+        "unit": "USD millions",
+        "quote": "Net income (loss) | 924 | 1.3 | % | (5,480)"
+      },
+      "diluted_eps": {
+        "value": 0.11,
+        "unit": "USD per share",
+        "quote": "Basic and diluted | $ | 0.11 | $ | (0.63)"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The interim CEO says sales, EPS, net income and adjusted EBITDA were all higher.",
+        "quote": "We reported higher sales, EPS, non-GAAP EPS, net income attributable to RCIHH common stockholders, and adjusted EBITDA, including adjusted EBITDA as a percentage of revenues."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The interim CEO says same-store sales rose 12.1% at Bombshells and fell 2.7% at Nightclubs.",
+        "quote": "4Q26 same-store sales increased 12.1% at Bombshells and declined just 2.7% at Nightclubs."
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The interim CEO says the company paid down debt instead of buying back shares.",
+        "quote": "Instead of buying back shares in 4Q26, we used our strong cash position to reduce debt, paying down $7.2 million, to $232.9 million"
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "Management reports higher profit and lower debt, but also cites challenging macroeconomic conditions and lower Nightclubs sales."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/935419-0001628280-26-078908.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/935419/000162828026078908/ex991_pressreleasefor09302.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/935419/000162828026078908/0001628280-26-078908-index.htm",
+    "saved_at": "2026-12-16T06:10:07+08:00"
   }
 ]

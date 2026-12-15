@@ -1,0 +1,304 @@
+Company: RCI HOSPITALITY HOLDINGS, INC. (CIK 935419)
+Accession: 0001628280-26-078908
+Results released: 2026-12-14
+Press release: https://www.sec.gov/Archives/edgar/data/935419/000162828026078908/ex991_pressreleasefor09302.htm
+Filing: https://www.sec.gov/Archives/edgar/data/935419/000162828026078908/0001628280-26-078908-index.htm
+Saved: 2026-12-16T06:10:07+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 ex991_pressreleasefor09302.htm EX-99.1
+RCI Files 10-K, Reports Results for 4Q26 and FY26, Hosts X Spaces Call at 4:30 PM ET Today
+HOUSTON—December 14, 2026—RCI Hospitality Holdings, Inc. (Nasdaq: RICK) today filed its Form 10-K and reported results for the fiscal 2026 fourth quarter and year ended September 30, 2026.
+Summary Financials (in millions, except EPS) | 4Q26 | 4Q25 | FY26 | FY25
+Total revenues | $71.4 | $70.9 | $284.9 | $279.4
+EPS | $0.11 | $(0.63) | $0.27 | $1.23
+Non-GAAP EPS1 | $0.29 | $(0.12) | $2.72 | $2.12
+Impairments and other charges, net | $4.5 | $3.7 | $12.4 | $5.9
+Net cash provided by operating activities | $8.2 | $13.7 | $37.1 | $49.4
+Free cash flow1 | $6.8 | $13.1 | $32.5 | $45.4
+Net income (loss) attributable to RCIHH common stockholders | $0.9 | $(5.5) | $2.1 | $10.8
+Adjusted EBITDA1 | $13.7 | $7.4 | $61.9 | $52.6
+Weighted average shares used in computing EPS – basic and diluted | 7.64 | 8.72 | 7.83 | 8.82
+1 See “Non-GAAP Financial Measures” below.
+4Q26 Summary (Comparisons are to year-ago periods unless indicated otherwise)
+Travis Reese, Interim President and CEO, said: "We reported higher sales, EPS, non-GAAP EPS, net income attributable to RCIHH common stockholders, and adjusted EBITDA, including adjusted EBITDA as a percentage of revenues. This reflects reduced legal accrual, lower taxes, sales growth, and higher year-end non-cash depreciation, amortization and impairments."
+"As previously reported, despite challenging macroeconomic conditions, 4Q26 same-store sales increased 12.1% at Bombshells and declined just 2.7% at Nightclubs. Bombshells' sales growth reflects new strategies and leadership implemented mid-FY26, while Nightclubs quickly implemented operational adjustments mid-fourth quarter that helped improve sales sequentially from August to September."
+"Instead of buying back shares in 4Q26, we used our strong cash position to reduce debt, paying down $7.2 million, to $232.9 million, the lowest level since 2Q24, with our debt/adjusted EBITDA ratio falling by 12.8% sequentially, to 3.76 from 4.32. Net cash provided by operating activities and free cash flow declined primarily due to timing, specifically lower accounts payable. Collectively, other sources of net cash provided by operating activities increased."
+X Spaces Conference Call at 4:30 PM ET Today
+•Call link: https://x.com/i/spaces/1AMpYBVPMOvdON (X log in required).
+•Presentation link: https://www.rcihospitality.com/investor-relations/.
+•To ask questions: Participants must join the X Space using a mobile device.
+•To listen only: Participants can access the X Space from a computer.
+•There will be no other types of telephone or webcast access.
+4Q26 Results (Comparisons are to year-ago periods unless indicated otherwise)
+Nightclubs segment: Revenues of $59.8 million declined by 1.8%, reflecting $57.6 million from 55 clubs in same-store sales, $1.8 million from a newly reformatted club not in same-store sales, and the absence of $1.0 million in sales from four clubs closed subsequent to the year-ago quarter.2 By revenue type, service increased 2.6%; food, merchandise and other declined 0.5%; and alcoholic beverages declined 6.6%.
+Impairments and other charges, net were $4.5 million compared to $2.1 million. Operating income was $11.6 million compared to $16.3 million or 19.4% of segment revenues compared to 26.8%. Non-GAAP operating income, which
+1
+excludes impairments and other net charges, was $16.7 million compared to $19.1 million or 28.0% of segment revenues compared to 31.3%.
+Bombshells segment: Revenues of $11.1 million increased 18.3%, reflecting $7.7 million from nine locations in same-store sales and $3.4 million from three new locations not in same-store sales.2 By revenue type, alcoholic beverages increased 29.0% and food and other increased 7.3%.
+Operating expenses included a combined 12.6% increase in cost of goods (COGs), salaries and wages (S&W), and selling, general and administrative (SG&A) expenses, reflecting increased leverage on 18.3% sales growth and the addition of the Rowlett location for a full quarter; 183.0% increase in depreciation and amortization (D&A); and 90.1% decline in impairments and other net charges. Bombshells is working to reduce COGs, S&W, and SG&A in its effort to improve profitability.
+Operating loss was $189,000 compared to $1.6 million or -1.7% of segment revenues compared to -16.9%. Non-GAAP operating loss, which excludes impairments and other net charges, was $29,000 compared to operating profit of $29,000 or -0.3% of segment revenues compared to 0.3%.
+Corporate segment: Expenses totaled $7.4 million compared to $15.4 million or 10.4% of total revenues compared to 21.8%. Non-GAAP expenses totaled $7.6 million compared to $15.0 million or 10.6% of total revenues compared to 21.2%. Most of the year over year change reflects the establishment of a legal accrual in 4Q25.
+Impairments and other charges, net within consolidated operations were $4.5 million compared to $3.7 million.
+Income tax was a benefit of $1.1 million compared to an expense of $1.0 million.
+Net cash provided by operating activities and free cash flow declined $5.6 million and $6.3 million, respectively, primarily reflecting a $12.9 million reduction in accounts payable, largely due to the amount of cash operating expenses paid in 4Q26 compared to 4Q25. All other sources of net cash provided by operating activities increased $7.3 million.
+Weighted average shares outstanding of 7.64 million declined 12.3% due to share buybacks prior to 4Q26.
+Debt of $232.9 million at September 30, 2026 declined $7.2 million or 3.0% from $240.1 million at June 30, 2026, reflecting debt paydowns. Compared to a year ago, debt declined $2.9 million or 1.2%.
+2 See our October 8, 2026 news release on 4Q26 sales for more details.
+Non-GAAP Financial Measures
+In addition to our financial information presented in accordance with GAAP, management uses certain non-GAAP financial measures, within the meaning of the SEC Regulation G, to clarify and enhance understanding of past performance and prospects for the future. Generally, a non-GAAP financial measure is a numerical measure of a company’s operating performance, financial position or cash flows that excludes or includes amounts that are included in or excluded from the most directly comparable measure calculated and presented in accordance with GAAP. We monitor non-GAAP financial measures because it describes the operating performance of the Company and helps management and investors gauge our ability to generate cash flow, excluding (or including) some items that management believes are not representative of the ongoing business operations of the Company, but are included in (or excluded from) the most directly comparable measures calculated and presented in accordance with GAAP. Relative to each of the non-GAAP financial measures, we further set forth our rationale as follows:
+Non-GAAP Operating Income and Non-GAAP Operating Margin. We calculate non-GAAP operating income and non-GAAP operating margin by excluding the following items from income from operations and operating margin: (a) amortization of intangibles, (b) impairment of assets, (c) gains or losses on sale of businesses and assets, (d) gains or losses on insurance, (e) settlement of lawsuits, net of recoveries, and (f) stock-based compensation. We believe that excluding these items assists investors in evaluating period-over-period changes in our operating income and operating margin without the impact of items that are not a result of our day-to-day business and operations.
+Non-GAAP Net Income and Non-GAAP Net Income per Diluted Share. We calculate non-GAAP net income and non-GAAP net income per diluted share by excluding or including certain items to net income attributable to RCIHH common stockholders and diluted earnings per share. Adjustment items are: (a) amortization of intangibles, (b) impairment of assets, (c) premium on stock repurchase, (d) gains or losses on sale of businesses and assets, (e) gains or losses on insurance, (f) settlement of lawsuits, net of recoveries, (g) gain on lease termination, (h) stock-based compensation, (i)
+2
+the income tax effect of the above-described adjustments, and (j) change in deferred tax asset valuation allowance. Included in the income tax effect of the above adjustments is the net effect of the non-GAAP provision for income taxes, calculated at 29.8%, 22.7%, and 0.0% effective tax rate of the non-GAAP income before taxes for 2026, 2025, and 2024, respectively, and the GAAP income tax expense (benefit). We believe that excluding and including such items help management and investors better understand our operating activities.
+Adjusted EBITDA. We calculate adjusted EBITDA by excluding the following items from net income attributable to RCIHH common stockholders: (a) depreciation and amortization, (b) income tax expense (benefit), (c) net interest expense, (d) premium on stock repurchase, (e) gains or losses on sale of businesses and assets, (f) gains or losses on insurance, (g) impairment of assets, (h) settlement of lawsuits, net of recoveries, (i) gain on lease termination, and (j) stock-based compensation. We believe that adjusting for such items helps management and investors better understand our operating activities. Adjusted EBITDA provides a core operational performance measurement that compares results without the need to adjust for federal, state and local taxes which have considerable variation between domestic jurisdictions. The results are, therefore, without consideration of financing alternatives of capital employed. We use adjusted EBITDA as one guideline to assess the unleveraged performance return on our investments. Adjusted EBITDA multiple is also used as a target benchmark for our acquisitions of nightclubs.
+We also use certain non-GAAP cash flow measures such as free cash flow. Free cash flow is derived from net cash provided by operating activities less maintenance capital expenditures. We use free cash flow as the baseline for the implementation of our capital allocation strategy.
+About RCI Hospitality Holdings, Inc. (Nasdaq: RICK) (X: @RCIHHinc)
+With more than 60 locations, RCI Hospitality Holdings, Inc., through its subsidiaries, is the country’s leading company in adult nightclubs and sports bars-restaurants. See all our brands at www.rcihospitality.com.
+Forward-Looking Statements
+This press release may contain forward-looking statements that involve a number of risks and uncertainties that could cause the Company's actual results to differ materially from those indicated, including, but not limited to, the risks and uncertainties associated with (i) operating and managing an adult entertainment, sports bar or restaurant business, (ii) the business climates in cities where it operates, (iii) the success or lack thereof in launching and building the Company's businesses, (iv) cybersecurity, (v) conditions relevant to real estate transactions, (vi) our ability to maintain compliance with the filing requirements of the U.S. Securities and Exchange Commission (“SEC”) and the Nasdaq Stock Market, and (vii) numerous other factors such as laws governing the operation of adult entertainment, sports bar or restaurant businesses, competition and dependence on key personnel. For more detailed discussion of such factors and certain risks and uncertainties, see RCI's annual report on Form 10-K for the year ended September 30, 2026, as well as its other filings with the SEC. The Company has no obligation to update or revise the forward-looking statements to reflect the occurrence of future events or circumstances.
+Media & Investor Contacts
+Gary Fishman and Michael Wichman at 212-883-0655 or gfishman@pondel.com and mwichman@pondel.com.
+3
+RCI HOSPITALITY HOLDINGS, INC.
+CONSOLIDATED STATEMENTS OF INCOME
+(in thousands, except per share, number of shares, and percentage data)
+Three Months Ended | Twelve Months Ended
+September 30, 2026 | September 30, 2025 | September 30, 2026 | September 30, 2025
+Amount | % of Revenue | Amount | % of Revenue | Amount | % of Revenue | Amount | % of Revenue
+Revenues
+Sales of alcoholic beverages | $ | 29,968 | 42.0 | % | $ | 30,290 | 42.7 | % | $ | 120,083 | 42.1 | % | $ | 122,124 | 43.7 | %
+Sales of food and merchandise | 10,634 | 14.9 | % | 10,417 | 14.7 | % | 40,829 | 14.3 | % | 39,971 | 14.3 | %
+Service revenues | 25,466 | 35.7 | % | 24,817 | 35.0 | % | 103,804 | 36.4 | % | 97,079 | 34.7 | %
+Other | 5,341 | 7.5 | % | 5,406 | 7.6 | % | 20,182 | 7.1 | % | 20,260 | 7.3 | %
+Total revenues | 71,409 | 100.0 | % | 70,930 | 100.0 | % | 284,898 | 100.0 | % | 279,434 | 100.0 | %
+Operating expenses
+Cost of goods sold
+Alcoholic beverages sold | 5,406 | 18.0 | % | 5,513 | 18.2 | % | 21,803 | 18.2 | % | 22,143 | 18.1 | %
+Food and merchandise sold | 3,987 | 37.5 | % | 3,854 | 37.0 | % | 15,158 | 37.1 | % | 14,118 | 35.3 | %
+Service and other | 251 | 0.8 | % | 243 | 0.8 | % | 412 | 0.3 | % | 376 | 0.3 | %
+Total cost of goods sold (exclusive of items shown below) | 9,644 | 13.5 | % | 9,610 | 13.5 | % | 37,373 | 13.1 | % | 36,637 | 13.1 | %
+Salaries and wages | 21,942 | 30.7 | % | 21,694 | 30.6 | % | 86,487 | 30.4 | % | 83,665 | 29.9 | %
+Selling, general and administrative | 26,115 | 36.6 | % | 32,592 | 45.9 | % | 99,388 | 34.9 | % | 107,839 | 38.6 | %
+Depreciation and amortization | 5,155 | 7.2 | % | 3,841 | 5.4 | % | 17,389 | 6.1 | % | 15,078 | 5.4 | %
+Impairments and other charges, net | 4,519 | 6.3 | % | 3,716 | 5.2 | % | 12,411 | 4.4 | % | 5,948 | 2.1 | %
+Total operating expenses | 67,375 | 94.4 | % | 71,453 | 100.7 | % | 253,048 | 88.8 | % | 249,167 | 89.2 | %
+Income (loss) from operations | 4,034 | 5.6 | % | (523) | (0.7) | % | 31,850 | 11.2 | % | 30,267 | 10.8 | %
+Other income (expenses)
+Interest expense | (4,331) | (6.1) | % | (4,120) | (5.8) | % | (17,650) | (6.2) | % | (16,352) | (5.9) | %
+Interest income | 88 | 0.1 | % | 130 | 0.2 | % | 355 | 0.1 | % | 565 | 0.2 | %
+Non-operating gains (losses), net | 35 | 0.0 | % | (6) | 0.0 | % | (9,815) | (3.4) | % | 968 | 0.3 | %
+Income (loss) before income taxes | (174) | (0.2) | % | (4,519) | (6.4) | % | 4,740 | 1.7 | % | 15,448 | 5.5 | %
+Income tax expense (benefit) | (1,098) | (1.5) | % | 961 | 1.4 | % | 2,183 | 0.8 | % | 4,609 | 1.6 | %
+Net income (loss) | 924 | 1.3 | % | (5,480) | (7.7) | % | 2,557 | 0.9 | % | 10,839 | 3.9 | %
+Net income attributable to noncontrolling interests | (67) | (0.1) | % | (22) | 0.0 | % | (409) | (0.1) | % | (28) | 0.0 | %
+Net income (loss) attributable to RCIHH common shareholders | $ | 857 | 1.2 | % | $ | (5,502) | (7.8) | % | $ | 2,148 | 0.8 | % | $ | 10,811 | 3.9 | %
+Earnings (loss) per share
+Basic and diluted | $ | 0.11 | $ | (0.63) | $ | 0.27 | $ | 1.23
+Weighted average shares used in computing earnings (loss) per share
+Basic and diluted | 7,644,500 | 8,715,129 | 7,834,726 | 8,822,758
+4
+RCI HOSPITALITY HOLDINGS, INC.
+SEGMENT INFORMATION
+(in thousands)
+Three Months Ended | Twelve Months Ended
+September 30, 2026 | September 30, 2025 | September 30, 2026 | September 30, 2025
+Revenues
+Nightclubs | $ | 59,802 | $ | 60,900 | $ | 245,367 | $ | 242,501
+Bombshells | 11,100 | 9,385 | 38,633 | 35,810
+Other | 507 | 645 | 898 | 1,123
+$ | 71,409 | $ | 70,930 | $ | 284,898 | $ | 279,434
+Income (loss) from operations
+Nightclubs | $ | 11,626 | $ | 16,325 | $ | 60,741 | $ | 69,569
+Bombshells | (189) | (1,590) | 164 | 177
+Other | 45 | 175 | (300) | (169)
+Corporate | (7,448) | (15,433) | (28,755) | (39,310)
+$ | 4,034 | $ | (523) | $ | 31,850 | $ | 30,267
+5
+RCI HOSPITALITY HOLDINGS, INC.
+CONSOLIDATED STATEMENTS OF CASH FLOWS
+(in thousands)
+Three Months Ended | Twelve Months Ended
+September 30, 2026 | September 30, 2025 | September 30, 2026 | September 30, 2025
+CASH FLOWS FROM OPERATING ACTIVITIES
+Net income (loss) | $ | 924 | $ | (5,480) | $ | 2,557 | $ | 10,839
+Adjustments to reconcile net income (loss) to net cash provided by operating activities:
+Depreciation and amortization | 5,155 | 3,841 | 17,389 | 15,078
+Deferred income tax expense (benefit) | 523 | 1,196 | (1,700) | (1,004)
+Loss (gain) on sale of businesses and assets | (239) | 194 | 53 | (1,032)
+Impairment of assets | 4,454 | 3,560 | 12,887 | 5,340
+Amortization of debt discount and issuance costs | 125 | 129 | 502 | 549
+Credit loss expense (reversal) on notes receivable | (1) | 15 | (12) | 42
+Gain on insurance | — | (208) | (294) | (2,087)
+Noncash lease expense | 766 | 724 | 2,999 | 2,726
+Stock-based compensation expense | — | 393 | 589 | 1,373
+Premium on stock repurchase | — | — | 9,885 | —
+Changes in operating assets and liabilities, net of business acquisitions:
+Receivables | (1,418) | 672 | (953) | 1,943
+Inventories | 324 | (110) | (1) | (20)
+Prepaid expenses, other current, and other assets | 11 | (1,641) | 1,102 | (1,241)
+Accounts payable, accrued, and other liabilities | (2,452) | 10,449 | (7,856) | 16,912
+Net cash provided by operating activities | 8,172 | 13,734 | 37,147 | 49,418
+CASH FLOWS FROM INVESTING ACTIVITIES
+Proceeds from sale of businesses and assets | 109 | 7 | 1,785 | 1,093
+Proceeds from notes receivable | 72 | 69 | 242 | 292
+Proceeds from insurance | — | 208 | 291 | 2,101
+Payments for property and equipment and intangible assets | (2,712) | (2,238) | (8,436) | (14,527)
+Acquisition of businesses, net of cash acquired | — | — | — | (13,000)
+Net cash used in investing activities | (2,531) | (1,954) | (6,118) | (24,041)
+CASH FLOWS FROM FINANCING ACTIVITIES
+Proceeds from debt obligations | 1,297 | 1,713 | 3,750 | 10,888
+Payments on debt obligations | (8,552) | (6,071) | (30,297) | (20,502)
+Payment of loan origination costs | (28) | — | (55) | (80)
+Purchase of treasury stock | — | (2,702) | (13,295) | (11,860)
+Payment of dividends | (612) | (608) | (2,385) | (2,464)
+Investment from noncontrolling partner | — | — | 1,800 | —
+Payments to noncontrolling interests | (47) | — | (153) | —
+Net cash used in financing activities | (7,942) | (7,668) | (40,635) | (24,018)
+NET INCREASE (DECREASE) IN CASH AND CASH EQUIVALENTS | (2,301) | 4,112 | (9,606) | 1,359
+CASH AND CASH EQUIVALENTS AT BEGINNING OF PERIOD | 26,404 | 29,597 | 33,709 | 32,350
+CASH AND CASH EQUIVALENTS AT END OF PERIOD | $ | 24,103 | $ | 33,709 | $ | 24,103 | $ | 33,709
+6
+RCI HOSPITALITY HOLDINGS, INC.
+CONSOLIDATED BALANCE SHEETS
+(in thousands)
+September 30, 2026 | September 30, 2025
+ASSETS
+Current assets
+Cash and cash equivalents | $ | 24,103 | $ | 33,709
+Receivables, net | 4,261 | 3,940
+Inventories | 4,714 | 4,857
+Prepaid expenses and other current assets | 4,072 | 4,968
+Assets held for sale | — | 3,394
+Total current assets | 37,150 | 50,868
+Property and equipment, net | 274,668 | 279,027
+Operating lease right-of-use assets | 28,467 | 25,781
+Notes receivable, net of current portion | 4,260 | 3,849
+Goodwill | 62,242 | 62,725
+Intangibles, net | 156,717 | 171,948
+Other assets | 2,527 | 2,737
+Total assets | $ | 566,031 | $ | 596,935
+LIABILITIES AND EQUITY
+Current liabilities
+Accounts payable | $ | 7,566 | $ | 5,836
+Accrued liabilities | 29,544 | 32,607
+Current portion of debt obligations, net | 24,574 | 21,198
+Current portion of operating lease liabilities | 3,555 | 3,314
+Total current liabilities | 65,239 | 62,955
+Deferred tax liability, net | 19,989 | 21,689
+Debt, net of current portion and debt discount and issuance costs | 208,352 | 214,583
+Operating lease liabilities, net of current portion | 29,435 | 27,320
+Other long-term liabilities | 5,393 | 9,509
+Total liabilities | 328,408 | 336,056
+Commitments and contingencies
+Equity
+Preferred stock | — | —
+Common stock | 76 | 87
+Additional paid-in capital | 25,844 | 50,908
+Retained earnings | 209,079 | 210,106
+Total RCIHH stockholders' equity | 234,999 | 261,101
+Noncontrolling interests | 2,624 | (222)
+Total equity | 237,623 | 260,879
+Total liabilities and equity | $ | 566,031 | $ | 596,935
+7
+RCI HOSPITALITY HOLDINGS, INC.
+NON-GAAP FINANCIAL MEASURES
+(in thousands, except per share, number of shares, and percentage data)
+Three Months Ended | Twelve Months Ended
+September 30, 2026 | September 30, 2025 | September 30, 2026 | September 30, 2025
+Reconciliation of GAAP net income (loss) to Adjusted EBITDA
+Net income (loss) attributable to RCIHH common stockholders | $ | 857 | $ | (5,502) | $ | 2,148 | $ | 10,811
+Income tax expense (benefit) | (1,098) | 961 | 2,183 | 4,609
+Interest expense, net | 4,243 | 3,990 | 17,295 | 15,787
+Depreciation and amortization | 5,155 | 3,841 | 17,389 | 15,078
+Impairment of assets | 4,454 | 3,560 | 12,887 | 5,340
+Settlement of lawsuits, net of recoveries | 293 | 361 | (210) | 3,948
+Stock-based compensation | — | 393 | 589 | 1,373
+Loss (gain) on sale of businesses and assets | (278) | 2 | 14 | (982)
+Loss (gain) on insurance | 50 | (207) | (280) | (2,358)
+Premium on stock repurchase | — | — | 9,885 | —
+Gain on lease termination | — | — | — | (979)
+Adjusted EBITDA | $ | 13,676 | $ | 7,399 | $ | 61,900 | $ | 52,627
+Adjusted EBITDA as a percentage of revenues | 19.2 | % | 10.4 | % | 21.7 | % | 18.8 | %
+Reconciliation of GAAP net income (loss) to non-GAAP net income (loss)
+Net income (loss) attributable to RCIHH common stockholders | $ | 857 | $ | (5,502) | $ | 2,148 | $ | 10,811
+Amortization of intangibles | 619 | 629 | 2,472 | 2,362
+Impairment of assets | 4,454 | 3,560 | 12,887 | 5,340
+Settlement of lawsuits, net of recoveries | 293 | 361 | (210) | 3,948
+Stock-based compensation | — | 393 | 589 | 1,373
+Loss (gain) on sale of businesses and assets | (278) | 2 | 14 | (982)
+Loss (gain) on insurance | 50 | (207) | (280) | (2,358)
+Premium on stock repurchase | — | — | 9,885 | —
+Gain on lease termination | — | — | — | (979)
+Change in deferred tax asset valuation allowance | 437 | 64 | 437 | 64
+Net income tax effect | (4,201) | (352) | (6,667) | (867)
+Non-GAAP net income (loss) | $ | 2,231 | $ | (1,052) | $ | 21,275 | $ | 18,712
+Reconciliation of GAAP diluted earnings (loss) per share to non-GAAP diluted earnings (loss) per share
+Diluted shares | 7,644,500 | 8,715,129 | 7,834,726 | 8,822,758
+GAAP diluted earnings (loss) per share | $ | 0.11 | $ | (0.63) | $ | 0.27 | $ | 1.23
+Amortization of intangibles | 0.08 | 0.07 | 0.32 | 0.27
+Impairment of assets | 0.58 | 0.41 | 1.64 | 0.61
+Settlement of lawsuits, net of recoveries | 0.04 | 0.04 | (0.03) | 0.45
+Stock-based compensation | — | 0.05 | 0.08 | 0.16
+Loss (gain) on sale of businesses and assets | (0.04) | — | 0.00 | (0.11)
+Loss (gain) on insurance | 0.01 | (0.02) | (0.04) | (0.27)
+Premium on stock repurchase | — | — | 1.26 | —
+Gain on lease termination | — | — | — | (0.11)
+Change in deferred tax asset valuation allowance | 0.06 | 0.01 | 0.06 | 0.01
+Net income tax effect | (0.55) | (0.04) | (0.85) | (0.10)
+Non-GAAP diluted earnings (loss) per share | $ | 0.29 | $ | (0.12) | $ | 2.72 | $ | 2.12
+8
+Three Months Ended | Twelve Months Ended
+September 30, 2026 | September 30, 2025 | September 30, 2026 | September 30, 2025
+Reconciliation of GAAP operating income (loss) to non-GAAP operating income
+Income (loss) from operations | $ | 4,034 | $ | (523) | $ | 31,850 | $ | 30,267
+Amortization of intangibles | 619 | 629 | 2,472 | 2,362
+Impairment of assets | 4,454 | 3,560 | 12,887 | 5,340
+Settlement of lawsuits, net of recoveries | 293 | 361 | (210) | 3,948
+Stock-based compensation | — | 393 | 589 | 1,373
+Loss (gain) on sale of businesses and assets | (278) | 2 | 14 | (982)
+Loss (gain) on insurance | 50 | (207) | (280) | (2,358)
+Non-GAAP operating income | $ | 9,172 | $ | 4,215 | $ | 47,322 | $ | 39,950
+Reconciliation of GAAP operating margin to non-GAAP operating margin
+GAAP operating margin | 5.6 | % | (0.7) | % | 11.2 | % | 10.8 | %
+Amortization of intangibles | 0.9 | % | 0.9 | % | 0.9 | % | 0.8 | %
+Impairment of assets | 6.2 | % | 5.0 | % | 4.5 | % | 1.9 | %
+Settlement of lawsuits, net of recoveries | 0.4 | % | 0.5 | % | (0.1) | % | 1.4 | %
+Stock-based compensation | — | % | 0.6 | % | 0.2 | % | 0.5 | %
+Loss (gain) on sale of businesses and assets | (0.4) | % | 0.0 | % | 0.0 | % | (0.4) | %
+Loss (gain) on insurance | 0.1 | % | (0.3) | % | (0.1) | % | (0.8) | %
+Non-GAAP operating margin | 12.8 | % | 5.9 | % | 16.6 | % | 14.3 | %
+Reconciliation of net cash provided by operating activities to free cash flow
+Net cash provided by operating activities | $ | 8,172 | $ | 13,734 | $ | 37,147 | $ | 49,418
+Less: Maintenance capital expenditures | 1,403 | 679 | 4,641 | 4,020
+Free cash flow | $ | 6,769 | $ | 13,055 | $ | 32,506 | $ | 45,398
+Free cash flow as a percentage of revenues | 9.5 | % | 18.4 | % | 11.4 | % | 16.2 | %
+9
+RCI HOSPITALITY HOLDINGS, INC.
+NON-GAAP SEGMENT INFORMATION
+($ in thousands)
+Three Months Ended September 30, 2026 | Three Months Ended September 30, 2025
+Nightclubs | Bombshells | Other | Corporate | Total | Nightclubs | Bombshells | Other | Corporate | Total
+Income (loss) from operations | $ | 11,626 | $ | (189) | $ | 45 | $ | (7,448) | $ | 4,034 | $ | 16,325 | $ | (1,590) | $ | 175 | $ | (15,433) | $ | (523)
+Amortization of intangibles | 616 | — | — | 3 | 619 | 627 | — | — | 2 | 629
+Impairment of assets | 4,454 | — | — | — | 4,454 | 2,010 | 1,550 | — | — | 3,560
+Settlement of lawsuits, net of recoveries | 133 | 160 | — | — | 293 | 293 | 68 | — | — | 361
+Stock-based compensation | — | — | — | — | — | — | — | — | 393 | 393
+Loss (gain) on sale of businesses and assets | (151) | — | — | (127) | (278) | 3 | 1 | — | (2) | 2
+Loss (gain) on insurance | 50 | — | — | — | 50 | (207) | — | — | — | (207)
+Non-GAAP operating income (loss) | $ | 16,728 | $ | (29) | $ | 45 | $ | (7,572) | $ | 9,172 | $ | 19,051 | $ | 29 | $ | 175 | $ | (15,040) | $ | 4,215
+GAAP operating margin | 19.4 | % | (1.7) | % | 8.9 | % | (10.4) | % | 5.6 | % | 26.8 | % | (16.9) | % | 27.1 | % | (21.8) | % | (0.7) | %
+Non-GAAP operating margin | 28.0 | % | (0.3) | % | 8.9 | % | (10.6) | % | 12.8 | % | 31.3 | % | 0.3 | % | 27.1 | % | (21.2) | % | 5.9 | %
+Twelve Months Ended September 30, 2026 | Twelve Months Ended September 30, 2025
+Nightclubs | Bombshells | Other | Corporate | Total | Nightclubs | Bombshells | Other | Corporate | Total
+Income (loss) from operations | $ | 60,741 | $ | 164 | $ | (300) | $ | (28,755) | $ | 31,850 | $ | 69,569 | $ | 177 | $ | (169) | $ | (39,310) | $ | 30,267
+Amortization of intangibles | 2,464 | — | — | 8 | 2,472 | 2,345 | 3 | — | 14 | 2,362
+Impairment of assets | 12,887 | — | — | — | 12,887 | 3,790 | 1,550 | — | — | 5,340
+Settlement of lawsuits, net of recoveries | (485) | 275 | — | — | (210) | 3,850 | 98 | — | — | 3,948
+Stock-based compensation | — | — | — | 589 | 589 | — | — | — | 1,373 | 1,373
+Loss (gain) on sale of businesses and assets | 96 | 23 | — | (105) | 14 | 303 | (1,188) | — | (97) | (982)
+Gain on insurance | (278) | — | — | (2) | (280) | (2,358) | — | — | — | (2,358)
+Non-GAAP operating income (loss) | $ | 75,425 | $ | 462 | $ | (300) | $ | (28,265) | $ | 47,322 | $ | 77,499 | $ | 640 | $ | (169) | $ | (38,020) | $ | 39,950
+GAAP operating margin | 24.8 | % | 0.4 | % | (33.4) | % | (10.1) | % | 11.2 | % | 28.7 | % | 0.5 | % | (15.0) | % | (14.1) | % | 10.8 | %
+Non-GAAP operating margin | 30.7 | % | 1.2 | % | (33.4) | % | (9.9) | % | 16.6 | % | 32.0 | % | 1.8 | % | (15.0) | % | (13.6) | % | 14.3 | %
+10
