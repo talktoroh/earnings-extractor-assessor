@@ -3455,5 +3455,120 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/935419/000162828026078908/ex991_pressreleasefor09302.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/935419/000162828026078908/0001628280-26-078908-index.htm",
     "saved_at": "2026-12-16T06:10:07+08:00"
+  },
+  {
+    "cik": "1482541",
+    "company": "BNB Standard Corp",
+    "accession": "0001482541-26-000098",
+    "release_date": "2026-12-15",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": {
+        "value": 22.1,
+        "unit": "USD millions",
+        "quote": "Net Income: Reported net income of $22.1 million, or $0.42 per basic and diluted share."
+      },
+      "diluted_eps": {
+        "value": 0.42,
+        "unit": "USD per share",
+        "quote": "Net Income: Reported net income of $22.1 million, or $0.42 per basic and diluted share."
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "Net income was driven mainly by an unrealised gain on digital assets, partly offset by a warrant liability loss.",
+        "quote": "Results were driven primarily by a $60.5 million unrealized gain on digital assets, of which $60.2 million related to BNB, partially offset by a $31.7 million non-cash loss on the change in fair value of warrant liabilities."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "Retail and Industry segment revenue fell 2.0% to $7.0 million.",
+        "quote": "Revenue from the Retail and Industry segment was $7.0 million, compared to $7.1 million in the prior-year quarter, a decrease of 2.0%"
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The company says its near-term priorities are staking, execution and resolving the litigation.",
+        "quote": "the Company’s near-term priorities are focused on commencing staking operations, driving operational and strategic execution and resolving the pending AMA litigation."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "Management reports a profit and a new CEO, but also notes a 36.0% fall in the BNB price since quarter end and a margin call."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1482541-0001482541-26-000098.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000098/exhibit991-earningsrelea.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000098/0001482541-26-000098-index.htm",
+    "saved_at": "2026-12-17T06:10:05+08:00"
+  },
+  {
+    "cik": "924383",
+    "company": "Genasys Inc.",
+    "accession": "0001193125-26-497524",
+    "release_date": "2026-12-15",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 21.384,
+        "unit": "USD millions",
+        "quote": "Revenues | $ | 21,384 | $ | 17,027"
+      },
+      "operating_income": {
+        "value": 6.771,
+        "unit": "USD millions",
+        "quote": "Income (loss) from operations | 6,771 | 1,311"
+      },
+      "net_income": {
+        "value": 6.272,
+        "unit": "USD millions",
+        "quote": "Net income (loss) | $ | 6,272 | $ | (1,408"
+      },
+      "diluted_eps": {
+        "value": 0.14,
+        "unit": "USD per share",
+        "quote": "Net income (loss) per common share - diluted | $ | 0.14 | $ | (0.03)"
+      }
+    },
+    "guidance": {
+      "text": "Management expects fiscal 2027 to be another solid year, with record revenue and adjusted EBITDA.",
+      "quote": "we expect fiscal 2027 to be another solid year."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Fiscal 2026 revenue grew 50% to a record $61.2 million.",
+        "quote": "Revenue grew 50% to a record $61.2 million, and we delivered our first full year of positive operating income since fiscal 2021."
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "Disciplined cost management is visible in margins.",
+        "quote": "Two years of disciplined cost management are now evident in our margins"
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "Management is confident of record revenue and adjusted EBITDA in fiscal 2027.",
+        "quote": "give us confidence in delivering record revenue and adjusted EBITDA."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls fiscal 2026 a turning point and expects profitable growth, while noting delayed Puerto Rico payments."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/924383-0001193125-26-497524.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/924383/000119312526497524/gnss-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/924383/000119312526497524/0001193125-26-497524-index.htm",
+    "saved_at": "2026-12-17T06:10:05+08:00"
   }
 ]
