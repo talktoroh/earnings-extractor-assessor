@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T09:46:16+08:00",
+  "fetched_at": "2026-12-17T09:54:23+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,91 +16,91 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-16&enddt=2026-12-16",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 145 ms"
+      "detail": "HTTP 200, 10 KB in 208 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 149 KB in 47 ms"
+      "detail": "HTTP 200, 149 KB in 149 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 22 ms"
+      "detail": "HTTP 200, 156 KB in 104 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 24 ms"
+      "detail": "HTTP 200, 153 KB in 94 ms"
     },
     {
       "name": "SideChannel, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1022505/000149315226056957/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 33 ms"
+      "detail": "HTTP 200, 1 KB in 148 ms"
     },
     {
       "name": "SideChannel, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1022505/000149315226056957/ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 62 KB in 31 ms"
+      "detail": "HTTP 200, 62 KB in 112 ms"
     },
     {
       "name": "Optex Systems Holdings Inc filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1397016/000149315226057038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 36 ms"
+      "detail": "HTTP 200, 1 KB in 106 ms"
     },
     {
       "name": "Optex Systems Holdings Inc press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1397016/000149315226057038/ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 85 KB in 49 ms"
+      "detail": "HTTP 200, 85 KB in 117 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 32 ms"
+      "detail": "HTTP 200, 3,175 KB in 160 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 38 ms"
+      "detail": "HTTP 200, 4,447 KB in 280 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 23 ms"
+      "detail": "HTTP 200, 2,745 KB in 161 ms"
     },
     {
       "name": "SideChannel, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001022505.json",
       "ok": true,
-      "detail": "HTTP 200, 1,582 KB in 876 ms"
+      "detail": "HTTP 200, 1,582 KB in 825 ms"
     },
     {
       "name": "Optex Systems Holdings Inc company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001397016.json",
       "ok": true,
-      "detail": "HTTP 200, 2,008 KB in 192 ms"
+      "detail": "HTTP 200, 2,008 KB in 300 ms"
     },
     {
       "name": "DEERE & CO company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json",
       "ok": true,
-      "detail": "HTTP 200, 5,121 KB in 40 ms"
+      "detail": "HTTP 200, 5,121 KB in 172 ms"
     },
     {
       "name": "Remix Therapeutics, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001787297.json",
       "ok": true,
-      "detail": "HTTP 200, 920 KB in 22 ms"
+      "detail": "HTTP 200, 920 KB in 382 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -112,37 +112,37 @@
       "name": "Oil-Dri Corp of America company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000074046.json",
       "ok": true,
-      "detail": "HTTP 200, 2,531 KB in 26 ms"
+      "detail": "HTTP 200, 2,531 KB in 160 ms"
     },
     {
       "name": "VIRCO MFG CORPORATION company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000751365.json",
       "ok": true,
-      "detail": "HTTP 200, 2,660 KB in 626 ms"
+      "detail": "HTTP 200, 2,660 KB in 265 ms"
     },
     {
       "name": "AUTOZONE INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000866787.json",
       "ok": true,
-      "detail": "HTTP 200, 3,397 KB in 28 ms"
+      "detail": "HTTP 200, 3,397 KB in 169 ms"
     },
     {
       "name": "ADOBE INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000796343.json",
       "ok": true,
-      "detail": "HTTP 200, 4,233 KB in 25 ms"
+      "detail": "HTTP 200, 4,233 KB in 314 ms"
     },
     {
       "name": "COSTCO WHOLESALE CORP /NEW company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000909832.json",
       "ok": true,
-      "detail": "HTTP 200, 3,644 KB in 30 ms"
+      "detail": "HTTP 200, 3,644 KB in 156 ms"
     },
     {
       "name": "Genasys Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000924383.json",
       "ok": true,
-      "detail": "HTTP 200, 2,757 KB in 830 ms"
+      "detail": "HTTP 200, 2,757 KB in 293 ms"
     }
   ],
   "files": [
