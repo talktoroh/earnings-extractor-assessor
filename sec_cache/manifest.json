@@ -1,112 +1,106 @@
 {
-  "fetched_at": "2026-12-18T08:58:34+08:00",
+  "fetched_at": "2026-12-19T08:25:56+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
     "start": "2026-12-16",
-    "end": "2026-12-17",
+    "end": "2026-12-18",
     "first_run": false,
     "note": null
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 23,
-  "answered": 22,
+  "requests": 22,
+  "answered": 21,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-16&enddt=2026-12-17",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-16&enddt=2026-12-18",
       "ok": true,
-      "detail": "HTTP 200, 25 KB in 241 ms"
+      "detail": "HTTP 200, 32 KB in 318 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 209 ms"
+      "detail": "HTTP 200, 148 KB in 239 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 178 ms"
+      "detail": "HTTP 200, 156 KB in 128 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 166 ms"
+      "detail": "HTTP 200, 153 KB in 127 ms"
     },
     {
-      "name": "Accenture plc filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/index.json",
+      "name": "Good Times Restaurants Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/825324/000121465926015578/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 115 ms"
+      "detail": "HTTP 200, 2 KB in 195 ms"
     },
     {
-      "name": "Accenture plc filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/0001467373-26-000056-index.htm",
+      "name": "Good Times Restaurants Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/825324/000121465926015578/ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 11 KB in 257 ms"
+      "detail": "HTTP 200, 164 KB in 206 ms"
     },
     {
-      "name": "Accenture plc press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
+      "name": "LiveOne, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1491419/000121390026130560/index.json",
       "ok": true,
-      "detail": "HTTP 200, 366 KB in 140 ms"
+      "detail": "HTTP 200, 1 KB in 93 ms"
     },
     {
-      "name": "Forward Industries, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/38264/000168316826009621/index.json",
+      "name": "LiveOne, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1491419/000121390026130560/ea031590401ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 116 ms"
-    },
-    {
-      "name": "Forward Industries, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/38264/000168316826009621/forward_ex9901.htm",
-      "ok": true,
-      "detail": "HTTP 200, 154 KB in 125 ms"
+      "detail": "HTTP 200, 29 KB in 108 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 361 ms"
+      "detail": "HTTP 200, 3,175 KB in 345 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 351 ms"
+      "detail": "HTTP 200, 4,447 KB in 99 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 358 ms"
+      "detail": "HTTP 200, 2,745 KB in 319 ms"
     },
     {
-      "name": "Accenture plc company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001467373.json",
+      "name": "Good Times Restaurants Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000825324.json",
       "ok": true,
-      "detail": "HTTP 200, 4,444 KB in 369 ms"
+      "detail": "HTTP 200, 2,542 KB in 374 ms"
     },
     {
-      "name": "Forward Industries, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000038264.json",
+      "name": "LiveOne, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001491419.json",
       "ok": true,
-      "detail": "HTTP 200, 2,299 KB in 490 ms"
+      "detail": "HTTP 200, 2,510 KB in 791 ms"
     },
     {
       "name": "DEERE & CO company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json",
       "ok": true,
-      "detail": "HTTP 200, 5,218 KB in 411 ms"
+      "detail": "HTTP 200, 5,218 KB in 465 ms"
     },
     {
       "name": "Remix Therapeutics, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001787297.json",
       "ok": true,
-      "detail": "HTTP 200, 920 KB in 344 ms"
+      "detail": "HTTP 200, 1,003 KB in 296 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -118,61 +112,60 @@
       "name": "Oil-Dri Corp of America company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000074046.json",
       "ok": true,
-      "detail": "HTTP 200, 2,531 KB in 418 ms"
+      "detail": "HTTP 200, 2,531 KB in 338 ms"
     },
     {
       "name": "VIRCO MFG CORPORATION company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000751365.json",
       "ok": true,
-      "detail": "HTTP 200, 2,660 KB in 324 ms"
+      "detail": "HTTP 200, 2,660 KB in 321 ms"
     },
     {
       "name": "AUTOZONE INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000866787.json",
       "ok": true,
-      "detail": "HTTP 200, 3,397 KB in 322 ms"
+      "detail": "HTTP 200, 3,428 KB in 388 ms"
     },
     {
       "name": "ADOBE INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000796343.json",
       "ok": true,
-      "detail": "HTTP 200, 4,233 KB in 450 ms"
+      "detail": "HTTP 200, 4,233 KB in 212 ms"
     },
     {
       "name": "COSTCO WHOLESALE CORP /NEW company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000909832.json",
       "ok": true,
-      "detail": "HTTP 200, 3,644 KB in 368 ms"
+      "detail": "HTTP 200, 3,644 KB in 367 ms"
     },
     {
       "name": "Genasys Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000924383.json",
       "ok": true,
-      "detail": "HTTP 200, 2,757 KB in 438 ms"
+      "detail": "HTTP 200, 2,757 KB in 507 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000038264.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000074046.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000315189.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000751365.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000796343.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000825324.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000866787.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000909832.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000924383.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001467373.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001491419.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001787297.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
-    "www.sec.gov_Archives_edgar_data_1467373_000146737326000056_0001467373-26-000056-index.htm",
-    "www.sec.gov_Archives_edgar_data_1467373_000146737326000056_index.json",
-    "www.sec.gov_Archives_edgar_data_1467373_000146737326000056_q1fy27earnings8-kexhibit.htm",
-    "www.sec.gov_Archives_edgar_data_38264_000168316826009621_forward_ex9901.htm",
-    "www.sec.gov_Archives_edgar_data_38264_000168316826009621_index.json"
+    "www.sec.gov_Archives_edgar_data_1491419_000121390026130560_ea031590401ex99-1.htm",
+    "www.sec.gov_Archives_edgar_data_1491419_000121390026130560_index.json",
+    "www.sec.gov_Archives_edgar_data_825324_000121465926015578_ex99_1.htm",
+    "www.sec.gov_Archives_edgar_data_825324_000121465926015578_index.json"
   ]
 }
