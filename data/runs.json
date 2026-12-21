@@ -11420,5 +11420,162 @@
       }
     ],
     "offline": false
+  },
+  {
+    "run_at": "2026-12-22T06:37:38+08:00",
+    "agent": "assessor",
+    "brief": "briefs/2026-12-22-assess.md",
+    "brief_checked": true,
+    "sources": {
+      "ok": 0,
+      "total": 6,
+      "failures": [
+        {
+          "name": "Remix Therapeutics, Inc. company facts",
+          "detail": "blocked_by_routine_network: data.sec.gov (the network proxy answered 403)"
+        },
+        {
+          "name": "SABINE ROYALTY TRUST company facts",
+          "detail": "blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run"
+        },
+        {
+          "name": "AUTOZONE INC company facts",
+          "detail": "blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run"
+        },
+        {
+          "name": "ADOBE INC. company facts",
+          "detail": "blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run"
+        },
+        {
+          "name": "COSTCO WHOLESALE CORP /NEW company facts",
+          "detail": "blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run"
+        },
+        {
+          "name": "Genasys Inc. company facts",
+          "detail": "blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run"
+        }
+      ]
+    },
+    "counts": {
+      "to_assess": 6,
+      "checked": 6,
+      "rechecks": 6,
+      "confirmed": 0,
+      "mismatch": 0,
+      "cannot_check": 24
+    },
+    "companies": [
+      {
+        "cik": "1787297",
+        "company": "Remix Therapeutics, Inc.",
+        "accession": "0001193125-26-482130",
+        "period_label": "merger completion release dated 24 November 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 0,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 3
+        }
+      },
+      {
+        "cik": "710752",
+        "company": "SABINE ROYALTY TRUST",
+        "accession": "0001193125-26-487939",
+        "period_label": "monthly distribution for December 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 0,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 3
+        }
+      },
+      {
+        "cik": "866787",
+        "company": "AUTOZONE INC",
+        "accession": "0001171843-26-007951",
+        "period_label": "quarter ended 21 November 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 0,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "796343",
+        "company": "ADOBE INC.",
+        "accession": "0000796343-26-000177",
+        "period_label": "quarter ended 27 November 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 0,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "909832",
+        "company": "COSTCO WHOLESALE CORP /NEW",
+        "accession": "0000909832-26-000181",
+        "period_label": "quarter ended 22 November 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 0,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "924383",
+        "company": "Genasys Inc.",
+        "accession": "0001193125-26-497524",
+        "period_label": "quarter ended 30 September 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 0,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      }
+    ],
+    "headline": "Checked 6 extractions: 0 figures confirmed, 0 mismatches, 24 cannot check.",
+    "radar_check": {
+      "watch_run_at": "2026-12-22T06:12:25+08:00",
+      "watch_brief": "briefs/2026-12-22-watch.md",
+      "brief_says": null,
+      "saved_for_run": 0,
+      "match": null
+    },
+    "offline": false
   }
 ]
