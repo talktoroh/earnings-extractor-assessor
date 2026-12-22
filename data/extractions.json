@@ -3570,5 +3570,116 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/924383/000119312526497524/gnss-ex99_1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/924383/000119312526497524/0001193125-26-497524-index.htm",
     "saved_at": "2026-12-17T06:10:05+08:00"
+  },
+  {
+    "cik": "1467373",
+    "company": "Accenture plc",
+    "accession": "0001467373-26-000056",
+    "release_date": "2026-12-17",
+    "period_end": "2026-11-30",
+    "period_label": "quarter ended 30 November 2026",
+    "figures": {
+      "revenue": {
+        "value": 19436.395,
+        "unit": "USD millions",
+        "quote": "Revenues | $ | 19,436,395"
+      },
+      "operating_income": {
+        "value": 3337.548,
+        "unit": "USD millions",
+        "quote": "OPERATING INCOME | 3,337,548"
+      },
+      "net_income": {
+        "value": 2487.898,
+        "unit": "USD millions",
+        "quote": "NET INCOME | 2,487,898"
+      },
+      "diluted_eps": {
+        "value": 4.06,
+        "unit": "USD per share",
+        "quote": "GAAP diluted EPS for the quarter were $4.06"
+      }
+    },
+    "guidance": {
+      "text": "Accenture continues to expect full-year fiscal 2027 revenue growth of 3% to 6% in local currency.",
+      "quote": "Company continues to expect full-year revenue growth to be 3% to 6% in local currency"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Management says demand is strong, with $21.5 billion in bookings.",
+        "quote": "We continue to see strong demand for reinvention, with $21.5 billion in bookings and 32 quarterly client bookings of $100 million or more."
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "Management says the start of the year supports confidence in its full-year outlook.",
+        "quote": "Our strong start to fiscal 2027 reinforces our confidence in our full-year outlook"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO speaks of strong demand and a strong start, and the full-year outlook is held."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1467373-0001467373-26-000056.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/0001467373-26-000056-index.htm",
+    "saved_at": "2026-12-23T06:10:07+08:00"
+  },
+  {
+    "cik": "38264",
+    "company": "Forward Industries, Inc.",
+    "accession": "0001683168-26-009621",
+    "release_date": "2026-12-17",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 8.422567,
+        "unit": "USD millions",
+        "quote": "Revenues, net | $ | 8,422,567"
+      },
+      "operating_income": {
+        "value": 391.022925,
+        "unit": "USD millions",
+        "quote": "Operating income/(loss) | 391,022,925"
+      },
+      "net_income": {
+        "value": 389.685304,
+        "unit": "USD millions",
+        "quote": "Net income/(loss) | 389,685,304"
+      },
+      "diluted_eps": {
+        "value": 4.52,
+        "unit": "USD per share",
+        "quote": "Diluted earnings/(loss) per share | $ | 4.52"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "costs",
+        "claim": "The Chairman says the operating cost base has been materially lowered.",
+        "quote": "materially lowered our operating cost base"
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The release says net income rose materially in the quarter, largely from a gain on digital assets.",
+        "quote": "Net income for the fourth quarter of fiscal 2026 increased materially to $389.7 million, or $4.52 per diluted share"
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "Management stresses growth in SOL per share but also notes volatility since quarter end and that gains have largely reversed."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/38264-0001683168-26-009621.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/38264/000168316826009621/forward_ex9901.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/38264/000168316826009621/0001683168-26-009621-index.htm",
+    "saved_at": "2026-12-23T06:10:07+08:00"
   }
 ]
