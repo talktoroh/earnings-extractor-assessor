@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T09:06:26+08:00",
+  "fetched_at": "2026-12-26T09:42:35+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,85 +16,85 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-21&enddt=2026-12-25",
       "ok": true,
-      "detail": "HTTP 200, 16 KB in 162 ms"
+      "detail": "HTTP 200, 16 KB in 45 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 170 ms"
+      "detail": "HTTP 200, 148 KB in 37 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 72 ms"
+      "detail": "HTTP 200, 156 KB in 16 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 121 ms"
+      "detail": "HTTP 200, 153 KB in 16 ms"
     },
     {
       "name": "Serapha Bio, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1782303/000119312526507016/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 91 ms"
+      "detail": "HTTP 200, 2 KB in 197 ms"
     },
     {
       "name": "Serapha Bio, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1782303/000119312526507016/d103009dex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 14 KB in 41 ms"
+      "detail": "HTTP 200, 14 KB in 99 ms"
     },
     {
       "name": "AFLAC INC filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/4977/000162828026080871/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 56 ms"
+      "detail": "HTTP 200, 2 KB in 87 ms"
     },
     {
       "name": "AFLAC INC press release",
       "url": "https://www.sec.gov/Archives/edgar/data/4977/000162828026080871/ex991-historicalresultsfin.htm",
       "ok": true,
-      "detail": "HTTP 200, 685 KB in 46 ms"
+      "detail": "HTTP 200, 685 KB in 114 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 106 ms"
+      "detail": "HTTP 200, 3,175 KB in 31 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 436 ms"
+      "detail": "HTTP 200, 4,447 KB in 32 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 192 ms"
+      "detail": "HTTP 200, 2,745 KB in 29 ms"
     },
     {
       "name": "Serapha Bio, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001782303.json",
       "ok": true,
-      "detail": "HTTP 200, 575 KB in 151 ms"
+      "detail": "HTTP 200, 575 KB in 28 ms"
     },
     {
       "name": "AFLAC INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000004977.json",
       "ok": true,
-      "detail": "HTTP 200, 5,252 KB in 443 ms"
+      "detail": "HTTP 200, 5,252 KB in 36 ms"
     },
     {
       "name": "Remix Therapeutics, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001787297.json",
       "ok": true,
-      "detail": "HTTP 200, 1,003 KB in 198 ms"
+      "detail": "HTTP 200, 1,003 KB in 807 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -106,7 +106,7 @@
       "name": "ADOBE INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000796343.json",
       "ok": true,
-      "detail": "HTTP 200, 4,233 KB in 129 ms"
+      "detail": "HTTP 200, 4,233 KB in 31 ms"
     }
   ],
   "files": [
