@@ -3681,5 +3681,108 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/38264/000168316826009621/forward_ex9901.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/38264/000168316826009621/0001683168-26-009621-index.htm",
     "saved_at": "2026-12-23T06:10:07+08:00"
+  },
+  {
+    "cik": "1506251",
+    "company": "Citius Pharmaceuticals, Inc.",
+    "accession": "0001213900-26-132618",
+    "release_date": "2026-12-23",
+    "period_end": "2026-09-30",
+    "period_label": "fiscal year ended 30 September 2026",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Management says LYMPHIR brought $9.2 million in sales in under twelve months on the market.",
+        "quote": "LYMPHIR delivered $9.2 million in sales in under twelve months on the market."
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "Management says wholesaler purchases in October and November exceeded the whole fourth quarter.",
+        "quote": "Wholesaler purchases across October and November alone outpaced the whole fiscal fourth quarter ending September 30, 2026"
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "Management lists its priorities for 2027.",
+        "quote": "Looking ahead to 2027, our priorities are to broaden LYMPHIR adoption across treating institutions, define the regulatory path for Mino-Lok, and strengthen our financial position,"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO stresses new commercial revenue and strengthening demand, though the release is for a full year."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1506251-0001213900-26-132618.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1506251/000121390026132618/ea031640501ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1506251/000121390026132618/0001213900-26-132618-index.htm",
+    "saved_at": "2026-12-30T06:10:04+08:00"
+  },
+  {
+    "cik": "1045942",
+    "company": "Track Group, Inc.",
+    "accession": "0001437749-26-040554",
+    "release_date": "2026-12-22",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 9.8,
+        "unit": "USD millions",
+        "quote": "Total Q4 FY26 revenue of $9.8 million increased approximately 7.5% compared to $9.1 million in Q4 FY25."
+      },
+      "operating_income": {
+        "value": 0.481,
+        "unit": "USD millions",
+        "quote": "Total Q4 FY26 operating income of $481 thousand increased approximately 50% compared to $321 thousand in Q4 FY25."
+      },
+      "net_income": {
+        "value": -0.127,
+        "unit": "USD millions",
+        "quote": "Net income in Q4 FY26 was negative $127 thousand compared to negative $790 thousand in Q4 FY25."
+      },
+      "diluted_eps": null
+    },
+    "guidance": {
+      "text": "For FY27 the company expects revenue growth and material growth in underlying profitability.",
+      "quote": "For FY27, we expect organic growth in revenue year over year and material growth in underlying profitability year over year"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Full-year revenue rose about 4.9%.",
+        "quote": "total revenue of $36.9 Million (“M”), an increase of approximately 4.9% over total revenue of $35.2M for the year ended September 30, 2025"
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "The CEO says the server migration is behind schedule, but other cost areas are ahead of expectations.",
+        "quote": "the ongoing project is behind schedule by a few months."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "Management expects revenue and profitability growth in FY27.",
+        "quote": "For FY27, we expect organic growth in revenue year over year and material growth in underlying profitability year over year"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls the year transformational and expects growth in revenue and profitability, noting one delayed project."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1045942-0001437749-26-040554.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1045942/000143774926040554/ex_1061442.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1045942/000143774926040554/0001437749-26-040554-index.htm",
+    "saved_at": "2026-12-30T06:10:04+08:00"
   }
 ]

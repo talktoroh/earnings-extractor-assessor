@@ -1,0 +1,142 @@
+Company: Track Group, Inc. (CIK 1045942)
+Accession: 0001437749-26-040554
+Results released: 2026-12-22
+Press release: https://www.sec.gov/Archives/edgar/data/1045942/000143774926040554/ex_1061442.htm
+Filing: https://www.sec.gov/Archives/edgar/data/1045942/000143774926040554/0001437749-26-040554-index.htm
+Saved: 2026-12-30T06:10:04+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 ex_1061442.htm EXHIBIT 99.1
+Exhibit 99.1
+FOR IMMEDIATE RELEASE
+December 22, 2026
+James Berg
+Chief Financial Officer
+jim.berg@trackgrp.com
+Track Group Reports Fiscal 2026 Financial Results
+NAPERVILLE, ILLINOIS – Track Group, Inc. (OTCQB: TRCK), a global leader in offender tracking and monitoring services, today announced financial results for its fiscal year ended September 30, 2026 (“FY26”). In FY26, the Company posted (i) total revenue of $36.9 Million (“M”), an increase of approximately 4.9% over total revenue of $35.2M for the year ended September 30, 2025 (“FY25”); (ii) FY26 operating income of $1.9M compared to FY25 operating income of $1.2M; and (iii) net income attributable to common shareholders of $22.1M in FY26 compared to net loss attributable to common shareholders of ($1.9M) in FY25.
+“Fiscal 2026 was a transformational year for Track Group, both financially and operationally. Financially, our comprehensive recapitalization and refinancing transactions reduced outstanding debt by more than half overnight, materially strengthening our balance sheet and enhancing financial flexibility. Long-term debt was over $47 million with accrued and unpaid interest before these transactions. Once we make our ECF principal repayment in the coming days, which we opted to maximize at 70% instead of the 50% minimum, we will have approximately $17 million in long-term debt at its carrying amount, which is net of deferred financing fees. Operationally, our strategic reinvestments in the Company and our focus on developing the most secure and dependable GPS tracking solutions in the electronic monitoring industry are delivering tangible results, as evidenced by our success in securing and expanding large-scale government contracts across major metropolitan areas, statewide programs and international markets. Together, these accomplishments position Track Group to capitalize on growing market opportunities, strengthen our competitive position and drive long-term shareholder value,” said Derek Cassell, Chief Executive Officer of Track Group.
+Derek continued, “I want to provide some updates on initiatives we have previously disclosed, and on some new initiatives. First, the rollout and customer excitement regarding our new XC5 device is continuing to accelerate, with the number of XC5s live in the field as of mid-December up roughly 31% in the past two and a half months compared to our fiscal year end. Keep in mind, a large portion of these new XC5 activations are associated with higher daily rates. Second, we have previously disclosed a server migration that is expected to save over $2 million per year at current business levels. While the expected size of the ongoing benefit here is intact, the ongoing project is behind schedule by a few months. Implications for additional cap-ex due to this delay are immaterial. We will not sacrifice public safety to accelerate this project. Fortunately, other areas of strategic focus have continued to exceed internal expectation on the cost side, particularly our new monitoring center cost and efficiency improvements along with some additional initiatives we will disclose at a later date when appropriate. These additional areas of strategic focus are expected to offset a material portion of the delayed server migration benefits in the current fiscal year. More meaningful to point out, is that when combined with the server cost savings on a run-rate basis, the run-rate savings achieved from all of the above-mentioned initiatives are currently expected to be materially higher than $2 million in savings per year. Third, two of our closest competitors have changed hands in the past 6 months, and we are using any disruption in the market caused by this to continue expanding our market share and product offerings. For this reason, and also due to some situation specific opportunities that have arisen, we are currently actively exploring, both, new types of industry partnerships and some targeted tuck-in M&A opportunities. M&A opportunities are only being evaluated if they meet our internal return benchmarks, are accretive to our credit metrics, are accretive to shareholders, and have material ongoing strategic benefits. I look forward to providing further updates here if and when we deem it necessary.”
+FINANCIAL HIGHLIGHTS
+● | Total FY26 revenue of $36.9M increased approximately 4.9% compared to FY25 revenue of $35.2M. The increase in revenue was driven principally by contract wins and expansions in Florida, Illinois, Indiana and Canada. Total Q4 FY26 revenue of $9.8 million increased approximately 7.5% compared to $9.1 million in Q4 FY25.
+● | Gross profit of $17.7M in FY26 increased approximately 1% compared to FY25 gross profit of $17.5M due to an increase in revenue, partially offset by an increase in cost of revenue, including depreciation and amortization. Total Q4 FY26 gross profit of $4.7 million increased approximately 6.5% compared to $4.4 million in Q4 FY25.
+● | Operating income in FY26 of $1.9M increased compared to the operating income of $1.2M in FY25. The increase in operating income in FY26 is primarily due to gain on the dissolution of our Israeli subsidiary and an increase in revenue, partially offset by an increase in cost of revenue. Total Q4 FY26 operating income of $481 thousand increased approximately 50% compared to $321 thousand in Q4 FY25.
+● | Adjusted EBITDA for FY26 of $6.5M, increased compared to $5.8M for FY25 primarily due to increased business from new contract wins and ongoing improvements in monitoring center costs. Adjusted EBITDA margin in FY26 increased to 17.6%, compared to 16.4% for FY25 for the same reasons. Adjusted EBITDA for Q4 FY26 of $2.25 million increased approximately 58.6% compared to $1.42 million in Q4 FY25. Adjusted EBITDA margin in Q4 FY26 increased to 23.0%, compared to 15.6% in Q4 FY25.
+● | Cash balance of $5.7M for FY26 increased compared to $4.1M for FY25.
+● | Net cash provided by operating activities for FY26 was $5.2M, an increase of approximately 20% compared to $4.3M for FY25.
+● | Capital expenditures (purchases of property and equipment and monitoring equipment, and capitalized software) for FY26 were $4.2M, a decrease of approximately 19% compared to $5.1M for FY25. Q4 FY26 capital expenditures were approximately $0.8M, continuing a downward trend.
+● | Net income attributable to shareholders in FY26 was $22.1M compared to net loss of ($1.9M) in FY25, an increase principally attributable to a gain on troubled debt restructuring. Net income in Q4 FY26 was negative $127 thousand compared to negative $790 thousand in Q4 FY25.
+- 1 -
+Business Outlook
+Entering FY27, the Company is well positioned to build upon its operational, commercial and financial momentum. The Company remains focused on expanding its market share domestically and internationally by delivering innovative public safety solutions that address the evolving needs of community corrections agencies, while maintaining financial discipline and driving sustainable, profitable growth. For FY27, we expect organic growth in revenue year over year and material growth in underlying profitability year over year with a continued material reduction in ongoing capital expenditures. The aforementioned server hosting migration which is underway should be fully complete well before year end. Additional cost savings initiatives, if they aren’t already incorporated on a run-rate basis, should be fully complete by year end as well.
+About Track Group, Inc.
+Track Group designs, manufactures, and markets location tracking devices; as well as develops and sells a variety of related software, services, and accessories, networking solutions, and monitoring applications. The Company's products and services are designed to empower professionals in security, law enforcement, corrections, and rehabilitation organizations worldwide with single-sourced offender management solutions that integrate reliable intervention technologies to support re-socialization and monitoring initiatives.
+The Company currently trades under the ticker symbol "TRCK" on the OTCQB exchange. For more information, visit www.trackgrp.com.
+Forward-Looking Statements
+Any statements contained in this document that are not historical facts are forward-looking statements as defined in the U.S. Private Securities Litigation Reform Act of 1995. Words such as "anticipate," "believe," "estimate," "expect," "forecast," "intend," "may," "plan," "project," "predict," "if", "should" and "will" and similar expressions as they relate to Track Group, Inc., and subsidiaries ("Track Group") are intended to identify such forward-looking statements. These statements are only predictions and reflect Track Group's current beliefs and expectations with respect to future events and are based on assumptions and subject to risks and uncertainties and subject to change at any time. Track Group may from time-to-time update these publicly announced projections, but it is not obligated to do so. Any projections of future results of operations should not be construed in any manner as a guarantee that such results will in fact occur. These projections are subject to change and could differ materially from final reported results. For a discussion of such risks and uncertainties, see "Risk Factors" in Track Group's annual report on Form 10-K, its quarterly report on Form 10-Q, and its other reports filed with the Securities and Exchange Commission under the Securities Exchange Act of 1934, as amended. New risks emerge from time to time. Readers are cautioned not to place undue reliance on these forward-looking statements, which speak only as of the dates on which they are made.
+Non-GAAP Financial Measures
+This release includes financial measures defined as “non-GAAP financial measures” by the Securities and Exchange Commission including Adjusted EBITDA. These measures may be different from non-GAAP financial measures used by other companies. The presentation of this financial information, which is not prepared under any comprehensive set of accounting rules or principles, is not intended to be considered in isolation or as a substitute for the financial information prepared and presented in accordance with generally accepted accounting principles. Reconciliations of these non-GAAP financial measures are based on the financial figures for the respective period.
+Non-GAAP Adjusted EBITDA excludes items included but not limited to interest, taxes, depreciation, amortization, impairment charges, gains and losses, currency effects, one-time charges or benefits that are not indicative of operations, charges to consolidate, integrate or consider recently acquired businesses, costs of closing facilities, stock based or other non-cash compensation or other stated cash and non-cash charges (the “Adjustments”).
+The Company believes the non-GAAP measures provide useful information to both management and investors when factoring in the Adjustments. Specific disclosure regarding the Company’s financial results, including management’s analysis of results from operations and financial condition, are contained in the Company’s annual report on Form 10-K for the fiscal year ended September 30, 2026, and other reports filed with the Securities and Exchange Commission. Investors are encouraged to carefully read and consider such disclosure and analysis contained in the Company’s Form 10-K and other reports, including the risk factors contained in such Form 10-K.
+- 2 -
+TRACK GROUP, INC. AND SUBSIDIARIES
+CONSOLIDATED BALANCE SHEETS
+AS OF SEPTEMBER 30, 2026 and 2025
+September 30,
+2026 | 2025
+Assets
+Current assets:
+Cash | $ | 5,721,130 | $ | 4,098,114
+Accounts receivable, net of allowance for credit losses of $867,455 and $596,059, respectively | 5,396,068 | 6,455,910
+Prepaid expense and deposits | 433,476 | 353,319
+Inventory, net of reserves of $0 and $61,535, respectively | 279,508 | 473,464
+Total current assets | 11,830,182 | 11,380,807
+Property and equipment, net of accumulated depreciation of $365,255 and $294,873, respectively | 515,559 | 497,889
+Monitoring equipment, net of accumulated depreciation of $6,673,425 and $5,896,304, respectively | 4,052,539 | 5,104,603
+Intangible assets, net of accumulated amortization of $24,014,137 and $21,616,041, respectively | 13,775,289 | 13,958,773
+Goodwill | 8,314,900 | 8,299,941
+Other assets, net | 1,623,012 | 1,061,507
+Total assets | $ | 40,111,481 | $ | 40,303,520
+Liabilities and Stockholders’ Equity (Deficit)
+Current liabilities:
+Accounts payable | $ | 2,196,895 | $ | 3,709,653
+Accrued liabilities | 2,078,325 | 4,886,603
+Current portion of long-term debt | 677,330 | -
+Total current liabilities | 4,952,550 | 8,596,256
+Long-term debt, net of current portion | 17,150,819 | 42,720,944
+Long-term liabilities | 1,069,877 | 529,265
+Warrant liability | 504,044 | -
+Total liabilities | 23,677,290 | 51,846,465
+Commitments and contingencies (Note 12)
+Stockholders’ equity (deficit):
+Common stock, $0.0001 par value: 60,000,000 shares authorized; 46,065,185 and 11,863,758 shares outstanding, respectively | 4,607 | 1,186
+Preferred stock, $0.0001 par value: 20,000,000 shares authorized; 0 shares outstanding | - | -
+Series A Convertible Preferred stock, $0.0001 par value: 1,200,000 shares authorized; 0 shares outstanding | - | -
+Paid in capital | 308,517,259 | 302,600,546
+Accumulated deficit | (293,028,189 | ) | (315,147,082 | )
+Accumulated other comprehensive income (loss) | 940,514 | 1,002,405
+Total equity (deficit) | 16,434,191 | (11,542,945 | )
+Total liabilities and stockholders’ equity (deficit) | $ | 40,111,481 | $ | 40,303,520
+- 3 -
+TRACK GROUP, INC. AND SUBSIDIARIES
+CONSOLIDATED STATEMENTS OF OPERATIONS AND COMPREHENSIVE INCOME/(LOSS)
+FOR THE FISCAL YEARS ENDED SEPTEMBER 30, 2026 and 2025
+2026 | 2025
+Revenue:
+Monitoring and other related services | $ | 34,427,528 | $ | 32,866,082
+Product sales and other | 2,504,643 | 2,349,372
+Total revenue | 36,932,171 | 35,215,454
+Cost of revenue:
+Monitoring, products and other related services | 15,838,503 | 14,759,280
+Depreciation and amortization included in cost of revenue | 3,443,396 | 2,956,526
+Total cost of revenue | 19,281,899 | 17,715,806
+Gross profit | 17,650,272 | 17,499,648
+Operating expense:
+General & administrative | 9,050,314 | 8,780,869
+Selling & marketing | 3,626,835 | 3,697,980
+Research & development | 2,723,609 | 2,799,720
+Depreciation & amortization | 952,238 | 910,259
+(Gain) loss on sale/dissolution of subsidiary | (630,472 | ) | 66,483
+Total operating expense | 15,722,524 | 16,255,311
+Operating income (loss) | 1,927,748 | 1,244,337
+Other income (expense):
+Interest income | 1,077 | 2,840
+Interest expense, net | (2,911,369 | ) | (2,338,150 | )
+Currency exchange rate gain (loss) | (649,474 | ) | (688,686 | )
+Gain on troubled debt restructuring | 23,464,004 | -
+Warrant liability issuance costs | (22,539 | ) | -
+Revaluation of warrant liability | 251,224 | -
+Total other income (expense) | 20,132,923 | (3,023,996 | )
+Income (loss) before income taxes | 22,060,671 | (1,779,659 | )
+Income tax expense (benefit) | (58,222 | ) | 104,094
+Net income (loss) attributable to common stockholders | 22,118,893 | (1,883,753 | )
+Release of cumulative translation adjustment for sale of subsidiary | - | 1,390,913
+Equity adjustment for sale of subsidiary | (582,883 | ) | 571,518
+Foreign currency translation adjustments | 520,992 | 559,306
+Comprehensive income (loss) | $ | 22,057,002 | $ | 637,984
+Net income (loss) per share – basic:
+Net income (loss) per common share | $ | 0.90 | $ | (0.16 | )
+Weighted average common shares outstanding | 24,669,873 | 11,863,758
+Net income (loss) per share – diluted:
+Net income (loss) per common share | $ | 0.89 | $ | (0.16 | )
+Weighted average common shares outstanding | 24,800,867 | 11,863,758
+- 4 -
+TRACK GROUP, INC. AND SUBSIDIARIES
+NON-GAAP ADJUSTED EBITDA SEPTEMBER 30 (UNAUDITED)
+(amounts in thousands, except share and per share data)
+Three Months Ended September 30, | Twelve Months Ended September 30,
+2026 | 2025 | 2026 | 2025
+Non-GAAP Adjusted EBITDA
+Net income (loss) attributable to common shareholders | $ | (127 | ) | $ | (790 | ) | $ | 22,119 | $ | (1,884 | )
+Interest expense, net | 885 | 632 | 2,910 | 2,335
+Depreciation and amortization | 1,260 | 991 | 4,396 | 3,867
+Income taxes (1) | (137 | ) | 1 | (58 | ) | 104
+Foreign exchange expense (gain)/loss | (93 | ) | 478 | 649 | 689
+(Gain)loss on sale/dissolution of subsidiary | - | - | (630 | ) | 66
+Gain on troubled debt restructuring | - | (23,464 | )
+Other charges, net (2) | 459 | 105 | 587 | 596
+Non-GAAP Adjusted EBITDA | $ | 2,247 | $ | 1,417 | $ | 6,509 | $ | 5,773
+Non-GAAP Adjusted EBITDA, percent of revenue | 23.0 | % | 15.6 | % | 17.6 | % | 16.4 | %
+(1) | Currently, the Company has significant U.S. tax loss carryforwards that may be used to offset future taxable income, subject to IRS limitations. However, the Company is still subject to certain state, commonwealth, and other foreign based taxes.
+(2) | Other charges in FY26 includes non-recurring expenses related to the recapitalization and refinancing transactions, severance, and stock-based compensation expense.
+- 5 -
