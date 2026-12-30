@@ -3784,5 +3784,106 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1045942/000143774926040554/ex_1061442.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1045942/000143774926040554/0001437749-26-040554-index.htm",
     "saved_at": "2026-12-30T06:10:04+08:00"
+  },
+  {
+    "cik": "1785530",
+    "company": "Werewolf Therapeutics, Inc.",
+    "accession": "0001193125-26-513492",
+    "release_date": "2026-12-29",
+    "period_end": "2026-12-28",
+    "period_label": "no quarter reported (merger closing, 28 December 2026)",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": {
+      "text": "The company expects its cash to fund operations into the second half of 2029, through topline results from its Phase 3 trial and an NDA submission.",
+      "quote": "with cash runway into the second half of 2029"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "outlook",
+        "claim": "The CEO says the merger and financing let the company focus on bringing neridronate to patients with CRPS-1.",
+        "quote": "Completing this merger and financing allows us to focus exclusively on bringing neridronate to patients living with CRPS-1"
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "Management expects the combined company's cash to fund it through the Phase 3 trial's topline results and an NDA submission.",
+        "quote": "fund the Company through topline results from the ongoing pivotal Phase 3 CRPS-RISE clinical trial and a planned New Drug Application"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO describes a strengthened balance sheet and a path to topline data; the release gives no financial results."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1785530-0001193125-26-513492.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526513492/d215333dex991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526513492/0001193125-26-513492-index.htm",
+    "saved_at": "2026-12-31T06:10:04+08:00"
+  },
+  {
+    "cik": "40570",
+    "company": "GEE Group Inc.",
+    "accession": "0001477932-26-007799",
+    "release_date": "2026-12-29",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 21.738,
+        "unit": "USD millions",
+        "quote": "NET REVENUES | 21,738 | 23,461"
+      },
+      "operating_income": {
+        "value": -14.145,
+        "unit": "USD millions",
+        "quote": "LOSS FROM OPERATIONS | (14,145 | ) | (773"
+      },
+      "net_income": {
+        "value": -13.97,
+        "unit": "USD millions",
+        "quote": "CONSOLIDATED NET LOSS | $ | (13,970 | ) | $ | (513"
+      },
+      "diluted_eps": {
+        "value": -3.81,
+        "unit": "USD per share",
+        "quote": "Consolidated net loss per share | $ | (3.81 | ) | $ | (0.14"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The company reports quarterly revenue lower than a year earlier.",
+        "quote": "Consolidated revenue of $21.7 million for the quarter ended September 30, 2026, compared with $23.5 million for the quarter ended September 30, 2025."
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "The company reports a higher gross margin than a year earlier.",
+        "quote": "Gross profit and gross margin of $8.6 million and 39.7%, respectively, for the quarter ended September 30, 2026, compared with $8.4 million and 35.8%, respectively for the quarter ended September 30, 2025."
+      },
+      {
+        "id": "M3",
+        "topic": "profit",
+        "claim": "The company says a goodwill impairment charge is included in the quarter's net loss.",
+        "quote": "Consolidated net loss for the quarter ended September 30, 2026, included a non-cash impairment charge of $13.3 million to reduce the Company’s goodwill."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The release states a goodwill impairment and lower revenue, alongside a higher gross margin; it gives no CEO or CFO quotes."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/40570-0001477932-26-007799.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/40570/000147793226007799/job_ex991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/40570/000147793226007799/0001477932-26-007799-index.htm",
+    "saved_at": "2026-12-31T06:10:04+08:00"
   }
 ]
